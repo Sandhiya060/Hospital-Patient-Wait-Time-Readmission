@@ -1,0 +1,1001 @@
+﻿patient_id,age,gender,department,doctor_id,visit_date,checkin_time,wait_time_mins,length_of_stay_days,treatment_cost,insurance_type,discharge_status,readmitted_30d,satisfaction_score,age_group,wait_time_bucket
+PAT-1522,19,Female,Orthopedics,DR-106,28-03-2026,07:37:00,51,6,82132.7,Government,Normal,No,4,18-35,31-60 mins
+PAT-1738,50,Male,General Medicine,DR-118,12-10-2026,13:15:00, ,3,47780.6,Government,Normal,No,4,36-60,60+ mins
+PAT-1741,35,Male,General Medicine,DR-104,15-09-2026,13:21:00,37,0,27631.1,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1661,36,Male,Emergency,DR-109,17-09-2026,16:19:00,37,0,44269.17,Private,Normal,No,1,36-60,31-60 mins
+PAT-1412,49,Male,Orthopedics,DR-114,17-08-2026,13:15:00,63,4,101025.18,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1679,72,Male,General Medicine,DR-103,21-10-2026,14:07:00,5,4,,,Normal,Yes,1,60+,0-15 mins
+PAT-1627,35,Male,Neurology,DR-106,14-01-2026,22:36:00, ,0,21057.33,Government,Normal,No,1,18-35,60+ mins
+PAT-1514,58,Male,Cardiology,DR-117,26-09-2026,13:34:00,57,3,59327.65,Private,Normal,No,2,36-60,31-60 mins
+PAT-1860,35,Female,General Medicine,DR-117,26-07-2026,19:11:00,24,13,143252.15,Corporate,Normal,Yes,2,18-35,16-30 mins
+PAT-1137,47,Male,General Medicine,DR-107,15-08-2026,18:47:00,41,12,60193.19,Private,Normal,No,2,36-60,31-60 mins
+PAT-1812,15,Female,General Medicine,DR-117,29-05-2026,08:18:00,70,3,58144.68,Corporate,Normal,No,2,Under 18,60+ mins
+PAT-1077,47,Female,Orthopedics,DR-102,12-03-2026,14:42:00,14,0,39881.9,Self-Pay,Transferred,No,2,36-60,0-15 mins
+PAT-1637,47,Female,Orthopedics,DR-105,08-07-2026,18:27:00,75,1,70987.62,Private,Normal,,2,36-60,60+ mins
+PAT-1974,41,Female,Cardiology,DR-105,24-10-2026,15:24:00,45,3,77679.49,Government,Normal,No,4,36-60,31-60 mins
+PAT-1939,59,Female,Orthopedics,DR-111,25-01-2026,17:14:00,34,3,87866.3,Government,Normal,No,5,36-60,31-60 mins
+PAT-1900,32,Male,Pediatrics,DR-110,22-01-2026,09:48:00,60,2,17109.79,Corporate,Normal,Yes,4,18-35,31-60 mins
+PAT-1281,45,Female,Emergency,DR-114,04-11-2026,07:23:00,66,4,20678.59,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1884,80,Male,Orthopedics,DR-110,03-04-2026,05:17:00,49,3,54527.35,Private,Normal,No,5,60+,31-60 mins
+PAT-1762,49,Male,General Medicine,DR-104,30-09-2026,11:50:00,52,2,30232.28,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1320,63,Male,Pediatrics,DR-105,30-01-2026,18:35:00,37,3,31731.05,Private,Normal,No,3,60+,31-60 mins
+PAT-1550,64,Female,Cardiology,DR-116,06-11-2026,12:46:00,67,3,20115.74,Private,Home Care,No,1,60+,60+ mins
+PAT-1175,43,Male,Pediatrics,DR-109,14-05-2026,11:23:00,51,6,61687.42,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1372,38,Male,Emergency,DR-108,22-06-2026,06:27:00,38,1,28482.05,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1528,46,Male,General Medicine,DR-114,15-07-2026,08:21:00,28,6,43313.81,Self-Pay,Normal,Yes,1,36-60,16-30 mins
+PAT-1211,5,Female,Emergency,DR-102,22-09-2026,12:41:00,36,2,75524.05,Government,Normal,No,2,Under 18,31-60 mins
+PAT-1236,15,Other,General Medicine,DR-109,07-08-2026,16:49:00,50,2,16678.75,Corporate,Home Care,Yes,1,Under 18,31-60 mins
+PAT-1102,47,Female,Emergency,DR-117,19-03-2026,02:06:00,77,7,102415.03,Self-Pay,Normal,Yes,2,36-60,60+ mins
+PAT-1068,63,Female,Cardiology,DR-103,09-10-2026,19:54:00,70,4,77968.31,Self-Pay,Normal,,1,60+,60+ mins
+PAT-1903,55,Female,Neurology,DR-118,07-05-2026,17:47:00,64,2,56924.15,Corporate,Normal,,1,36-60,60+ mins
+PAT-1948,44,Male,Orthopedics,DR-118,07-10-2026,20:41:00,13,5,56311.71,Private,Normal,Yes,4,36-60,0-15 mins
+PAT-1347,82,Male,General Medicine,DR-109,29-07-2026,19:06:00,35,2,34975.99,Self-Pay,Normal,No,,60+,31-60 mins
+PAT-1140,43,Female,Orthopedics,DR-104,04-01-2026,16:53:00,52,4,43103.52,Corporate,Home Care,No,3,36-60,31-60 mins
+PAT-1622,60,Female,Orthopedics,DR-116,19-07-2026,12:28:00,67,,25574.15,Government,Normal,No,3,36-60,60+ mins
+PAT-1500,28,Other,Orthopedics,DR-116,24-01-2026,11:58:00,14,5,106408.59,Private,Normal,Yes,3,18-35,0-15 mins
+PAT-1371,87,Male,Emergency,DR-108,08-08-2026,16:51:00,22,3,66026.89,Government,Normal,No,,60+,16-30 mins
+PAT-1199,,Female,General Medicine,DR-108,20-04-2026,02:52:00,38,2,87245.86,Government,Normal,No,5,,31-60 mins
+PAT-1688,43,Female,Cardiology,DR-102,28-05-2026,13:17:00,42,0,11036.19,Private,Normal,No,4,36-60,31-60 mins
+PAT-1585,33,Male,Emergency,DR-109,07-03-2026,20:43:00,20,1,61134.8,Private,Normal,No,2,18-35,16-30 mins
+PAT-1902,3,Male,General Medicine,DR-105,26-01-2026,08:33:00,64,2,44795.87,Private,Normal,No,3,Under 18,60+ mins
+PAT-1060,50,Female,Neurology,DR-110,12-02-2026,10:57:00,70,1,82027.16,Self-Pay,Normal,Yes,2,36-60,60+ mins
+PAT-1329,42,Female,Emergency,DR-112,23-06-2026,11:48:00,57,2,55389.93,Private,Normal,No,5,36-60,31-60 mins
+PAT-1097,15,Female,Cardiology,DR-109,22-02-2026,08:28:00,46,2,19124.96,Private,AMA,No,4,Under 18,31-60 mins
+PAT-1313,74,Female,General Medicine,DR-101,05-03-2026,20:28:00,0,,29474.73,Self-Pay,AMA,No,4,60+,0-15 mins
+PAT-1975,58,Female,General Medicine,DR-110,18-10-2026,15:28:00,50,0,47483.78,Government,Normal,No,,36-60,31-60 mins
+PAT-1300,70,Female,Emergency,DR-118,05-06-2026,10:22:00, ,2,22762.96,Government,Normal,No,1,60+,60+ mins
+PAT-1278,47,,Cardiology,DR-109,04-06-2026,18:15:00,78,1,19378.97,Self-Pay,Normal,Yes,2,36-60,60+ mins
+PAT-1925,92,Male,Cardiology,DR-104,16-10-2026,03:23:00,14,4,35336.09,Corporate,Normal,Yes,1,60+,0-15 mins
+PAT-1602,68,Female,Orthopedics,DR-112,20-10-2026,08:19:00,60,1,,Private,Normal,Yes,4,60+,31-60 mins
+PAT-1440,70,Female,Cardiology,DR-102,12-11-2026,09:16:00,61,7,83767.93,Self-Pay,AMA,No,,60+,60+ mins
+PAT-1838,37,Female,General Medicine,DR-111,17-02-2026,14:23:00,47,6,40317.06,Self-Pay,Normal,No,2,36-60,31-60 mins
+PAT-1571,1,Female,Neurology,DR-108,23-10-2026,11:48:00,70,0,14501.05,Government,Transferred,,3,Under 18,60+ mins
+PAT-1880,46,Male,Neurology,DR-105,29-07-2026,09:53:00,53,4,23893.39,Corporate,Normal,Yes,2,36-60,31-60 mins
+PAT-1262,10,Male,Neurology,DR-101,02-03-2026,18:09:00,45,10,,Corporate,AMA,No,1,Under 18,31-60 mins
+PAT-1579,54,Female,Emergency,DR-117,16-03-2026,06:32:00,47,1,19755.18,Corporate,Normal,No,,36-60,31-60 mins
+PAT-1024,0,Male,Orthopedics,DR-109,08-07-2026,15:47:00,60,3,28674.45,Private,Normal,No,2,Under 18,31-60 mins
+PAT-1031,,Female,Pediatrics,DR-103,30-04-2026,17:40:00,45,9,58517.9,Government,Transferred,No,3,,31-60 mins
+PAT-1618,37,Female,General Medicine,DR-101,25-09-2026,14:46:00,44,6,74221.57,Government,Normal,No,4,36-60,31-60 mins
+PAT-1011,33,Male,Orthopedics,DR-103,01-11-2026,18:25:00,88,1,55642.35,Corporate,Normal,No,1,18-35,60+ mins
+PAT-1222,37,Female,Orthopedics,DR-110,21-10-2026,06:39:00,25,5,28235.64,Private,Normal,No,5,36-60,16-30 mins
+PAT-1821,59,Male,Emergency,DR-117,24-10-2026,10:13:00,76,1,54023.58,Corporate,Normal,Yes,3,36-60,60+ mins
+PAT-1297,74,Male,Cardiology,DR-104,26-01-2026,12:29:00,78,2,91884.09,Private,Normal,Yes,1,60+,60+ mins
+PAT-1055,50,Female,Cardiology,DR-103,11-11-2026,11:37:00,78,3,89805.71,Government,Normal,Yes,3,36-60,60+ mins
+PAT-1543,15,Female,Emergency,DR-111,09-11-2026,15:47:00,57,6,36604.9,,Transferred,No,3,Under 18,31-60 mins
+PAT-1210,40,Male,Pediatrics,DR-118,26-09-2026,16:02:00,72,6,97555.34,Government,Normal,No,1,36-60,60+ mins
+PAT-1605,57,Female,Cardiology,DR-102,06-07-2026,09:04:00,60,1,73102.89,Corporate,Home Care,No,3,36-60,31-60 mins
+PAT-1693,22,Male,General Medicine,DR-105,14-01-2026,05:29:00,37,3,29322.6,Private,Normal,No,5,18-35,31-60 mins
+PAT-1663,40,Female,Neurology,DR-101,24-07-2026,16:50:00,18,0,3996.46,Self-Pay,Normal,No,,36-60,16-30 mins
+PAT-1867,35,Male,General Medicine,DR-106,29-06-2026,15:35:00,30,3,33285.15,Government,Normal,No,1,18-35,16-30 mins
+PAT-1071,24,Female,Emergency,DR-101,11-02-2026,15:36:00,43,0,53112.05,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1544,49,Female,General Medicine,DR-115,01-09-2026,08:19:00,39,3,90218.22,Corporate,Transferred,No,3,36-60,31-60 mins
+PAT-1108,36,Female,Emergency,DR-107,16-04-2026,14:34:00,38,2,69288.49,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1494,63,Female,Neurology,DR-108,12-05-2026,08:59:00,40,1,63584.73,Private,Normal,No,1,60+,31-60 mins
+PAT-1591,37,Male,Cardiology,DR-112,02-04-2026,20:15:00,55,5,38344.84,Private,Transferred,Yes,2,36-60,31-60 mins
+PAT-1742,33,Male,Cardiology,DR-105,18-09-2026,12:11:00,55,2,90780.65,Private,Home Care,No,1,18-35,31-60 mins
+PAT-1293,64,Male,General Medicine,DR-116,30-08-2026,12:15:00,45,1,75625.52,Private,AMA,No,5,60+,31-60 mins
+PAT-1290,62,Male,General Medicine,DR-117,25-02-2026,11:29:00,57,1,27280.83,Private,Normal,No,1,60+,31-60 mins
+PAT-1653,39,Male,General Medicine,DR-115,30-07-2026,05:23:00,21,,47354.94,Self-Pay,Normal,No,4,36-60,16-30 mins
+PAT-1040,27,Male,Orthopedics,DR-107,16-07-2026,07:24:00,60,12,,Corporate,Normal,No,4,18-35,31-60 mins
+PAT-1590,26,Female,Cardiology,DR-109,06-04-2026,10:33:00,54,4,71348.88,Government,Normal,No,2,18-35,31-60 mins
+PAT-1308,92,Male,Pediatrics,DR-118,28-03-2026,08:49:00,23,1,40007.58,Self-Pay,Normal,Yes,4,60+,16-30 mins
+PAT-1680,26,Female,Orthopedics,DR-114,29-08-2026,16:31:00,61,1,18122.87,Government,Normal,No,2,18-35,60+ mins
+PAT-1067,28,Other,Cardiology,DR-101,06-04-2026,11:35:00,40,12,114287.16,Self-Pay,Home Care,No,4,18-35,31-60 mins
+PAT-1276,72,Male,Emergency,DR-111,18-06-2026,17:51:00,39,2,45809.56,Government,Normal,Yes,3,60+,31-60 mins
+PAT-1068,63,,Neurology,DR-103,09-10-2026,19:54:00,70,4,77968.31,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1319,42,Female,Cardiology,DR-105,18-09-2026,11:46:00,40,2,21995.67,Government,Normal,No,5,36-60,31-60 mins
+PAT-1549,42,Female,General Medicine,DR-103,21-03-2026,21:29:00,26,5,79522.33,Private,Normal,No,,36-60,16-30 mins
+PAT-1307,65,Male,Orthopedics,DR-117,10-01-2026,20:11:00,31,0,70779.16,Corporate,Normal,No,1,60+,31-60 mins
+PAT-1715,57,Other,Cardiology,DR-118,15-07-2026,08:08:00,5,4,73666.24,Government,Normal,No,5,36-60,0-15 mins
+PAT-1754,1,Male,Orthopedics,DR-104,11-09-2026,18:58:00,55,2,17129.97,Corporate,Home Care,No,3,Under 18,31-60 mins
+PAT-1328,33,Female,Emergency,DR-107,31-08-2026,15:35:00,43,7,71526.99,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1383,67,Male,Pediatrics,DR-103,02-01-2026,22:49:00,54,8,70115.06,Corporate,Normal,No,3,60+,31-60 mins
+PAT-1452,65,Female,General Medicine,DR-108,11-04-2026,08:52:00,54,16,84504.63,Private,AMA,No,4,60+,31-60 mins
+PAT-1523,42,Female,Emergency,DR-110,11-11-2026,06:14:00,40,0,57238.03,Corporate,Normal,Yes,2,36-60,31-60 mins
+PAT-1219,,Female,General Medicine,DR-111,12-07-2026,18:36:00,66,5,33756.53,Self-Pay,Normal,Yes,2,,60+ mins
+PAT-1788,62,Female,Emergency,DR-108,22-03-2026,15:11:00,23,0,66806.27,Self-Pay,Transferred,Yes,4,60+,16-30 mins
+PAT-1437,33,Male,Pediatrics,DR-116,24-05-2026,19:53:00,80,3,76949.37,Self-Pay,AMA,No,,18-35,60+ mins
+PAT-1765,41,Male,General Medicine,DR-107,20-10-2026,16:57:00,17,3,59420.36,,Home Care,No,4,36-60,16-30 mins
+PAT-1089,31,Female,Cardiology,DR-109,15-04-2026,06:28:00,38,0,17405.22,Private,Normal,No,3,18-35,31-60 mins
+PAT-1064,30,Female,General Medicine,DR-110,02-07-2026,05:41:00,14,5,54729.6,Corporate,Normal,No,3,18-35,0-15 mins
+PAT-1827,11,Female,General Medicine,DR-102,09-04-2026,13:06:00,22,0,13967.33,Government,Transferred,No,2,Under 18,16-30 mins
+PAT-1717,30,Other,General Medicine,DR-116,17-07-2026,14:52:00,42,0,25611.78,Government,Normal,No,1,18-35,31-60 mins
+PAT-1352,55,Female,Cardiology,DR-113,15-10-2026,12:14:00,65,0,8943.14,Government,Normal,Yes,5,36-60,60+ mins
+PAT-1937,33,,Neurology,DR-115,22-06-2026,18:51:00,15,5,81054.99,Corporate,Normal,No,3,18-35,0-15 mins
+PAT-1257,57,Male,Pediatrics,DR-114,13-03-2026,15:09:00,29,1,,Private,Normal,Yes,3,36-60,16-30 mins
+PAT-1636,47,Female,Neurology,DR-118,31-08-2026,20:33:00,26,18,98171.61,Corporate,Normal,Yes,3,36-60,16-30 mins
+PAT-1645,41,Female,Pediatrics,DR-106,12-08-2026,12:54:00,39,3,68786.6,Government,AMA,No,3,36-60,31-60 mins
+PAT-1555,70,Female,General Medicine,DR-107,02-08-2026,21:40:00,45,1,63118.81,Private,Normal,,2,60+,31-60 mins
+PAT-1960,27,Male,Neurology,DR-113,10-11-2026,11:48:00,80,0,32865.03,Private,Normal,No,3,18-35,60+ mins
+PAT-1169,44,Female,General Medicine,DR-112,21-01-2026,13:04:00,52,4,75326.9,Self-Pay,Transferred,No,3,36-60,31-60 mins
+PAT-1918,67,Male,Cardiology,DR-117,25-07-2026,20:03:00,53,0,37736.72,Private,Normal,Yes,1,60+,31-60 mins
+PAT-1529,52,Male,Pediatrics,DR-106,01-01-2026,13:00:00,65,3,81803.19,Self-Pay,Home Care,Yes,2,36-60,60+ mins
+PAT-1824,59,Male,Pediatrics,DR-107,20-09-2026,19:01:00,8,1,17125.56,Government,Transferred,No,2,36-60,0-15 mins
+PAT-1927,51,Female,Cardiology,DR-117,23-05-2026,09:19:00,86,6,77847.63,Private,Normal,No,3,36-60,60+ mins
+PAT-1817,20,Male,Cardiology,DR-118,21-02-2026,16:02:00,41,2,21825.02,Corporate,Normal,No,4,18-35,31-60 mins
+PAT-1087,36,Female,General Medicine,DR-102,06-05-2026,11:14:00,74,1,70801.31,Self-Pay,Transferred,Yes,3,36-60,60+ mins
+PAT-1433,49,Male,Orthopedics,DR-102,01-05-2026,18:36:00,80,2,,Corporate,Normal,No,,36-60,60+ mins
+PAT-1185,45,Female,Neurology,DR-115,10-02-2026,10:40:00,81,1,59488.48,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1468,24,Male,Emergency,DR-105,12-02-2026,18:03:00,38,2,36738.75,Self-Pay,Normal,No,3,18-35,31-60 mins
+PAT-1535,22,Female,General Medicine,DR-107,20-05-2026,01:52:00,63,2,85739.83,Corporate,Normal,No,4,18-35,60+ mins
+PAT-1295,50,Male,Orthopedics,DR-115,09-03-2026,17:24:00,46,2,71837.82,Government,Normal,No,2,36-60,31-60 mins
+PAT-1893,19,Female,Neurology,DR-110,22-03-2026,16:37:00,47,4,39073.86,Government,Normal,No,3,18-35,31-60 mins
+PAT-1426,47,Female,Orthopedics,DR-106,19-09-2026,14:30:00,55,3,23351.64,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1714,69,Female,Cardiology,DR-104,17-03-2026,21:32:00,31,8,98900.99,Corporate,Normal,Yes,3,60+,31-60 mins
+PAT-1261,20,Male,Pediatrics,DR-108,07-04-2026,14:44:00,66,3,59429.99,Private,Transferred,Yes,2,18-35,60+ mins
+PAT-1238,62,,Pediatrics,DR-103,04-10-2026,11:44:00,52,2,57864.86,Self-Pay,Normal,No,3,60+,31-60 mins
+PAT-1560,66,Female,Orthopedics,DR-113,02-04-2026,18:02:00,51,6,91667.03,Private,Normal,Yes,1,60+,31-60 mins
+PAT-1584,73,Female,General Medicine,DR-116,21-08-2026,14:52:00,36,2,27132.37,Corporate,Normal,No,1,60+,31-60 mins
+PAT-1446,90,Female,Neurology,DR-114,16-09-2026,14:40:00,12,0,39414.77,Corporate,Normal,No,1,60+,0-15 mins
+PAT-1868,75,Female,Neurology,DR-102,06-03-2026,16:28:00,57,1,20332.4,Self-Pay,Normal,No,1,60+,31-60 mins
+PAT-1801,20,Female,General Medicine,DR-118,27-06-2026,18:00:00,65,2,76323.28,,Normal,Yes,4,18-35,60+ mins
+PAT-1600,49,,Pediatrics,DR-113,03-08-2026,10:15:00,59,3,20537.77,Private,AMA,No,3,36-60,31-60 mins
+PAT-1850,53,Male,Pediatrics,DR-104,18-07-2026,08:22:00,49,6,91229.86,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1266,89,Female,General Medicine,DR-113,13-08-2026,16:07:00,47,1,55311.53,Government,Home Care,No,4,60+,31-60 mins
+PAT-1089,31,Male,Emergency,DR-109,15-04-2026,06:28:00,38,0,17405.22,Private,Normal,No,3,18-35,31-60 mins
+PAT-1530,8,Male,General Medicine,DR-106,17-09-2026,18:01:00,76,3,89167.5,Private,Normal,No,3,Under 18,60+ mins
+PAT-1056,39,Other,General Medicine,DR-112,10-07-2026,11:49:00,51,8,91550,Private,Normal,Yes,5,36-60,31-60 mins
+PAT-1121,25,Female,Emergency,DR-113,08-02-2026,06:42:00,13,0,27803.24,Self-Pay,Normal,No,5,18-35,0-15 mins
+PAT-1216,56,Male,General Medicine,DR-110,07-08-2026,10:33:00,97,3,92413.3,Corporate,Normal,Yes,3,36-60,60+ mins
+PAT-1026,75,Female,Cardiology,DR-109,15-06-2026,18:05:00,61,3,62582.45,,AMA,No,3,60+,60+ mins
+PAT-1073,29,Male,Pediatrics,DR-115,13-09-2026,13:05:00,7,7,113718.33,Self-Pay,Normal,No,1,18-35,0-15 mins
+PAT-1045,68,Male,Pediatrics,DR-101,26-01-2026,09:08:00,68,1,75289.79,Government,Normal,No,1,60+,60+ mins
+PAT-1248,51,Male,Orthopedics,DR-108,12-02-2026,01:46:00,30,10,76426.87,,Normal,No,,36-60,16-30 mins
+PAT-1722,57,Male,Orthopedics,DR-115,07-09-2026,16:42:00,43,4,51655.56,Private,Normal,No,5,36-60,31-60 mins
+PAT-1282,14,Female,Cardiology,DR-114,03-04-2026,08:18:00,27,6,66156.55,Corporate,Normal,Yes,4,Under 18,16-30 mins
+PAT-1894,13,Male,Pediatrics,DR-115,08-04-2026,09:38:00,18,4,42174.79,Self-Pay,Normal,No,1,Under 18,16-30 mins
+PAT-1915,18,Female,Cardiology,DR-110,24-04-2026,09:54:00,44,1,37610.79,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1811,37,Female,Cardiology,DR-109,12-07-2026,12:57:00,67,10,94522.15,Private,Normal,No,3,36-60,60+ mins
+PAT-1245,45,Male,Neurology,DR-115,31-10-2026,11:47:00,45,3,80044.44,Private,Normal,No,5,36-60,31-60 mins
+PAT-1823,35,Male,Emergency,DR-107,30-10-2026,13:04:00,33,1,45236.09,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1322,1,Female,General Medicine,DR-101,12-04-2026,08:56:00,39,3,85769.1,,AMA,No,2,Under 18,31-60 mins
+PAT-1644,25,Male,General Medicine,DR-114,10-01-2026,20:55:00,49,3,47614.24,Private,Normal,No,2,18-35,31-60 mins
+PAT-1159,58,Female,Cardiology,DR-107,31-05-2026,22:04:00,59,0,32996.05,Self-Pay,Normal,No,,36-60,31-60 mins
+PAT-1175,43,Male,General Medicine,DR-109,14-05-2026,11:23:00,51,6,61687.42,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1430,40,Female,Orthopedics,DR-116,13-08-2026,09:47:00,62,9,58056.7,Private,AMA,No,5,36-60,60+ mins
+PAT-1942,61,Female,Cardiology,DR-115,24-08-2026,13:29:00,46,3,94209.69,Private,Normal,No,5,60+,31-60 mins
+PAT-1463,31,Female,General Medicine,DR-106,04-02-2026,14:14:00,57,,22085.5,Corporate,Normal,,5,18-35,31-60 mins
+PAT-1310,14,Male,Orthopedics,DR-105,11-07-2026,08:15:00,36,1,43720.46,Corporate,Normal,No,4,Under 18,31-60 mins
+PAT-1698,42,Male,Cardiology,DR-101,17-05-2026,10:04:00,35,4,47724.5,Government,Normal,No,5,36-60,31-60 mins
+PAT-1061,51,Male,Orthopedics,DR-105,29-08-2026,00:05:00, ,1,51825.15,Corporate,Normal,Yes,5,36-60,60+ mins
+PAT-1885,34,Female,Orthopedics,DR-103,12-09-2026,09:27:00,59,10,88332.09,Self-Pay,Normal,No,5,18-35,31-60 mins
+PAT-1596,62,Female,General Medicine,DR-117,27-10-2026,12:31:00,47,8,93137.72,Private,Normal,Yes,4,60+,31-60 mins
+PAT-1768,86,Female,Cardiology,DR-110,15-02-2026,09:56:00,58,2,82134.73,Corporate,Normal,No,4,60+,31-60 mins
+PAT-1650,41,Male,Neurology,DR-114,24-06-2026,18:50:00,17,1,35953.3,Corporate,Normal,Yes,1,36-60,16-30 mins
+PAT-1651,15,,Neurology,DR-107,28-09-2026,10:59:00,68,1,22035.42,Government,AMA,No,1,Under 18,60+ mins
+PAT-1866,47,Male,General Medicine,DR-101,17-01-2026,09:11:00,62,1,27192.73,Government,Transferred,No,4,36-60,60+ mins
+PAT-1669,33,Male,General Medicine,DR-113,25-03-2026,20:35:00,41,8,42373.82,Corporate,Normal,Yes,2,18-35,31-60 mins
+PAT-1299,47,Male,Orthopedics,DR-117,05-07-2026,12:49:00,0,9,,Government,Normal,No,1,36-60,0-15 mins
+PAT-1690,9,Female,Emergency,DR-103,01-03-2026,15:42:00,28,8,40618.79,Self-Pay,Normal,Yes,5,Under 18,16-30 mins
+PAT-1315,50,Male,Orthopedics,DR-109,14-10-2026,00:27:00,27,3,19330.54,Corporate,Normal,No,5,36-60,16-30 mins
+PAT-1311,33,Male,Cardiology,DR-110,24-01-2026,13:04:00,25,5,34268.58,Self-Pay,Normal,Yes,3,18-35,16-30 mins
+PAT-1362,92,Male,Cardiology,DR-103,19-05-2026,07:35:00,34,4,26929.34,Self-Pay,AMA,No,2,60+,31-60 mins
+PAT-1480,38,Male,Pediatrics,DR-101,17-08-2026,15:38:00,17,1,50360.92,Government,Normal,Yes,3,36-60,16-30 mins
+PAT-1111,,Other,General Medicine,DR-103,04-07-2026,11:57:00,66,2,62737.96,Government,Normal,No,3,,60+ mins
+PAT-1486,34,Male,Pediatrics,DR-117,02-10-2026,09:25:00,47,1,43529.57,Government,Normal,No,1,18-35,31-60 mins
+PAT-1487,33,Female,Pediatrics,DR-114,12-01-2026,09:36:00,49,4,98979.15,Corporate,Transferred,No,2,18-35,31-60 mins
+PAT-1364,28,Male,Cardiology,DR-115,04-04-2026,10:29:00,55,2,46218.38,Government,AMA,Yes,1,18-35,31-60 mins
+PAT-1255,60,Male,Orthopedics,DR-115,23-06-2026,17:57:00,62,6,38259.15,Government,Normal,No,2,36-60,60+ mins
+PAT-1260,72,Male,Cardiology,DR-103,21-09-2026,15:48:00,5,1,51399.98,Self-Pay,Normal,No,1,60+,0-15 mins
+PAT-1803,37,Male,General Medicine,DR-114,10-07-2026,07:14:00,33,3,94299.44,Private,Normal,No,4,36-60,31-60 mins
+PAT-1678,9,Female,General Medicine,DR-102,08-10-2026,04:02:00,22,3,93467.2,Corporate,Normal,No,3,Under 18,16-30 mins
+PAT-1495,16,Male,Cardiology,DR-118,27-01-2026,15:12:00,38,1,14339.64,Corporate,Normal,No,4,Under 18,31-60 mins
+PAT-1671,45,Male,Emergency,DR-111,12-06-2026,00:21:00,31,2,63390.39,Government,Normal,No,5,36-60,31-60 mins
+PAT-1378,35,Male,General Medicine,DR-104,15-07-2026,09:40:00,78,1,74206.73,Self-Pay,Normal,No,3,18-35,60+ mins
+PAT-1527,53,Male,Orthopedics,DR-111,04-01-2026,05:48:00,23,0,52756.51,Government,Normal,No,1,36-60,16-30 mins
+PAT-1846,82,Male,Orthopedics,DR-113,08-10-2026,07:05:00,35,7,103430.3,Self-Pay,Normal,Yes,3,60+,31-60 mins
+PAT-1138,91,Female,Pediatrics,DR-117,23-07-2026,07:01:00,42,4,,Corporate,Normal,No,1,60+,31-60 mins
+PAT-1356,31,Female,Emergency,DR-104,17-03-2026,22:43:00,34,3,,Government,Normal,No,2,18-35,31-60 mins
+PAT-1366,65,Male,Neurology,DR-102,07-11-2026,08:59:00,66,1,24793.23,Government,Home Care,No,2,60+,60+ mins
+PAT-1943,54,Female,Orthopedics,DR-106,06-05-2026,09:57:00,39,4,49609.64,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1750,56,Male,General Medicine,DR-108,09-02-2026,18:54:00,40,4,,Self-Pay,Normal,Yes,4,36-60,31-60 mins
+PAT-1949,29,Female,General Medicine,DR-118,15-03-2026,15:14:00,23,2,88129.69,Self-Pay,Normal,No,4,18-35,16-30 mins
+PAT-1830,75,Male,General Medicine,DR-105,26-04-2026,10:50:00,24,0,9252.39,Government,Normal,No,1,60+,16-30 mins
+PAT-1657,67,Male,Orthopedics,DR-106,08-02-2026,08:05:00,35,3,84081.45,Government,Home Care,No,4,60+,31-60 mins
+PAT-1200,23,Female,General Medicine,DR-116,30-03-2026,19:44:00,59,3,64701.81,Corporate,Normal,No,4,18-35,31-60 mins
+PAT-1214,63,Female,General Medicine,DR-102,05-04-2026,16:02:00,36,0,51874.34,Private,Normal,No,5,60+,31-60 mins
+PAT-1409,42,Male,Pediatrics,DR-114,03-03-2026,08:20:00,38,0,2989.33,Private,Normal,No,5,36-60,31-60 mins
+PAT-1333,18,Female,Cardiology,DR-104,21-07-2026,05:56:00,48,4,71944.95,Private,Normal,No,5,18-35,31-60 mins
+PAT-1209,51,Female,General Medicine,DR-101,19-05-2026,09:42:00,92,2,16022.38,Corporate,Normal,Yes,2,36-60,60+ mins
+PAT-1614,,Male,Orthopedics,DR-116,11-09-2026,14:48:00,57,6,98241.43,Self-Pay,Normal,No,3,,31-60 mins
+PAT-1079,18,Male,Pediatrics,DR-109,15-10-2026,08:39:00,18,6,32738.91,Government,Normal,Yes,,18-35,16-30 mins
+PAT-1030,30,Male,General Medicine,DR-117,14-07-2026,12:55:00,68,1,53480.56,Private,Normal,Yes,3,18-35,60+ mins
+PAT-1536,51,Female,Emergency,DR-106,12-05-2026,16:44:00,61,1,53604.05,Private,Transferred,No,4,36-60,60+ mins
+PAT-1696,20,Female,General Medicine,DR-116,30-10-2026,08:42:00,39,11,63561.49,Corporate,Home Care,Yes,1,18-35,31-60 mins
+PAT-1558,17,Male,General Medicine,DR-107,02-11-2026,10:03:00,33,0,25085.1,Corporate,AMA,No,,Under 18,31-60 mins
+PAT-1837,50,Male,Pediatrics,DR-111,03-06-2026,18:05:00,63,5,64082.41,Government,Normal,No,2,36-60,60+ mins
+PAT-1597,39,Male,General Medicine,DR-102,23-01-2026,21:12:00,27,1,72755.88,Corporate,Normal,No,2,36-60,16-30 mins
+PAT-1166,45,Female,Emergency,DR-108,21-02-2026,06:12:00,42,2,36023.9,Self-Pay,Home Care,No,2,36-60,31-60 mins
+PAT-1919,1,Female,Cardiology,DR-101,15-03-2026,02:16:00,55,7,97077.28,Self-Pay,Normal,No,2,Under 18,31-60 mins
+PAT-1496,26,Female,Cardiology,DR-109,10-09-2026,10:30:00,54,3,40019.71,Government,Normal,No,2,18-35,31-60 mins
+PAT-1825,24,Female,Neurology,DR-103,11-01-2026,16:44:00,15,1,14325.35,Self-Pay,AMA,No,4,18-35,0-15 mins
+PAT-1066,28,Male,Cardiology,DR-101,15-03-2026,16:28:00,37,2,75506.03,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1142,66,Female,Emergency,DR-118,04-04-2026,19:41:00,22,1,68141.53,Self-Pay,Normal,No,5,60+,16-30 mins
+PAT-1926,24,Male,Emergency,DR-115,12-07-2026,15:11:00,70,1,82690.26,Government,Normal,No,3,18-35,60+ mins
+PAT-1828,63,Female,Pediatrics,DR-101,23-06-2026,15:01:00,65,1,,,Normal,No,1,60+,60+ mins
+PAT-1656,28,Female,Cardiology,DR-102,28-03-2026,10:09:00,59,2,14090.6,Corporate,Home Care,No,1,18-35,31-60 mins
+PAT-1332,62,Male,General Medicine,DR-113,06-11-2026,13:58:00,8,13,98635.07,Private,Transferred,No,2,60+,0-15 mins
+PAT-1665,43,Female,Cardiology,DR-111,06-04-2026,10:59:00,56,1,20001.22,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1250,38,Female,Neurology,DR-103,15-10-2026,09:21:00,53,1,45954.2,Government,Normal,Yes,4,36-60,31-60 mins
+PAT-1908,38,Female,Cardiology,DR-110,09-09-2026,16:20:00,63,4,35713.29,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1709,34,Male,Pediatrics,DR-117,09-05-2026,17:30:00,79,3,73152.26,Private,Normal,No,3,18-35,60+ mins
+PAT-1306,24,Male,Pediatrics,DR-113,30-04-2026,10:02:00,67,10,107948.72,Government,Normal,No,3,18-35,60+ mins
+PAT-1735,1,Female,Orthopedics,DR-112,05-05-2026,16:21:00,38,3,20900.25,Corporate,Normal,No,5,Under 18,31-60 mins
+PAT-1200,23,Male,Orthopedics,DR-116,30-03-2026,19:44:00,59,3,64701.81,Corporate,Normal,No,4,18-35,31-60 mins
+PAT-1050,46,Male,Cardiology,DR-103,14-03-2026,21:05:00,28,1,41056.01,Self-Pay,Normal,No,2,36-60,16-30 mins
+PAT-1897,36,Other,Cardiology,DR-111,17-10-2026,16:40:00,60,4,64576.38,Private,Transferred,No,4,36-60,31-60 mins
+PAT-1003,77,Female,General Medicine,DR-109,06-02-2026,08:46:00,48,1,28540.64,Government,AMA,No,3,60+,31-60 mins
+PAT-1545,34,Female,Pediatrics,DR-105,15-07-2026,12:49:00,0,3,51818.2,Corporate,Home Care,No,1,18-35,0-15 mins
+PAT-1351,52,Male,Neurology,DR-101,24-03-2026,10:24:00,63,5,45511.98,Private,Transferred,No,3,36-60,60+ mins
+PAT-1905,41,,Cardiology,DR-108,18-01-2026,17:36:00,39,3,16393,Corporate,Transferred,Yes,5,36-60,31-60 mins
+PAT-1537,30,Male,Neurology,DR-103,04-02-2026,15:28:00,46,11,115222.07,Government,Normal,No,3,18-35,31-60 mins
+PAT-1345,50,Female,General Medicine,DR-113,23-07-2026,21:05:00,24,4,54815.9,Self-Pay,Normal,No,4,36-60,16-30 mins
+PAT-1295,50,Female,Orthopedics,DR-115,09-03-2026,17:24:00,46,2,71837.82,Government,Normal,No,2,36-60,31-60 mins
+PAT-1482,9,Female,Cardiology,DR-117,04-10-2026,09:51:00,43,3,32969.97,Self-Pay,Normal,No,2,Under 18,31-60 mins
+PAT-1576,29,Female,Cardiology,DR-116,28-04-2026,18:58:00,49,1,,Private,Normal,No,3,18-35,31-60 mins
+PAT-1034,73,Female,Orthopedics,DR-115,31-07-2026,13:39:00,38,8,100959.21,Government,Normal,No,5,60+,31-60 mins
+PAT-1032,56,Female,Orthopedics,DR-109,14-09-2026,12:38:00,75,7,59913.85,Private,Normal,Yes,,36-60,60+ mins
+PAT-1232,92,Female,Neurology,DR-106,30-10-2026,16:23:00,44,2,69014.7,Private,Normal,,4,60+,31-60 mins
+PAT-1964,36,Female,Pediatrics,DR-114,08-10-2026,00:55:00,46,3,31526.54,Private,Normal,No,1,36-60,31-60 mins
+PAT-1193,41,Female,General Medicine,DR-102,31-01-2026,08:34:00,18,12,,Self-Pay,Normal,No,2,36-60,16-30 mins
+PAT-1334,75,Male,Orthopedics,DR-117,23-01-2026,06:44:00,38,1,39345.04,,Normal,No,4,60+,31-60 mins
+PAT-1004,34,Male,Cardiology,DR-115,15-03-2026,09:35:00,45,1,41774.22,Self-Pay,Home Care,No,1,18-35,31-60 mins
+PAT-1205,,Female,Emergency,DR-118,15-02-2026,13:29:00,24,9,45319.33,Self-Pay,Normal,Yes,3,,16-30 mins
+PAT-1515,33,Female,General Medicine,DR-116,28-08-2026,17:19:00, ,13,115788.03,Private,Normal,No,2,18-35,60+ mins
+PAT-1800,58,Female,General Medicine,DR-110,11-10-2026,06:53:00,31,0,31440.53,,Transferred,No,1,36-60,31-60 mins
+PAT-1307,65,Male,General Medicine,DR-117,10-01-2026,20:11:00,31,0,70779.16,Corporate,Normal,,1,60+,31-60 mins
+PAT-1110,,Male,Pediatrics,DR-107,08-08-2026,13:20:00,61,0,48772.87,Self-Pay,Normal,No,2,,60+ mins
+PAT-1431,30,Female,Neurology,DR-107,20-10-2026,13:22:00,29,3,26512.44,Corporate,Transferred,No,3,18-35,16-30 mins
+PAT-1078,63,Male,Cardiology,DR-116,12-06-2026,14:59:00,54,4,29676.49,Corporate,Normal,No,3,60+,31-60 mins
+PAT-1085,92,Male,General Medicine,DR-118,31-01-2026,06:59:00,5,2,25528.44,Corporate,Transferred,Yes,5,60+,0-15 mins
+PAT-1287,57,Male,Cardiology,DR-101,18-06-2026,16:28:00,54,4,99443.13,Government,AMA,No,5,36-60,31-60 mins
+PAT-1083,39,Male,General Medicine,DR-110,02-03-2026,20:23:00,48,2,21652.99,Self-Pay,Normal,No,5,36-60,31-60 mins
+PAT-1077,47,Male,Pediatrics,DR-102,12-03-2026,14:42:00,14,0,39881.9,Self-Pay,Transferred,No,2,36-60,0-15 mins
+PAT-1790,41,Male,General Medicine,DR-104,09-11-2026,20:51:00,12,1,21282.31,Private,Normal,No,1,36-60,0-15 mins
+PAT-1895,35,Male,General Medicine,DR-109,24-04-2026,10:41:00,70,2,87415.07,Self-Pay,Normal,No,1,18-35,60+ mins
+PAT-1399,53,Male,General Medicine,DR-110,14-11-2026,19:06:00,62,3,69243.65,Corporate,Normal,Yes,5,36-60,60+ mins
+PAT-1324,13,Male,General Medicine,DR-111,07-05-2026,17:55:00,63,7,73830.72,Corporate,Normal,No,5,Under 18,60+ mins
+PAT-1520,57,Male,General Medicine,DR-107,18-10-2026,15:21:00,37,1,66876.29,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1917,14,Female,General Medicine,DR-109,04-08-2026,12:24:00,21,0,22224.46,Corporate,Normal,No,1,Under 18,16-30 mins
+PAT-1923,63,Female,Orthopedics,DR-103,18-04-2026,10:28:00,50,0,23561.91,Government,AMA,No,3,60+,31-60 mins
+PAT-1006,62,Female,Pediatrics,DR-106,04-10-2026,20:58:00, ,1,15340.96,Self-Pay,Normal,,1,60+,60+ mins
+PAT-1732,15,Female,Pediatrics,DR-111,18-05-2026,07:11:00,32,4,75182.93,Self-Pay,Transferred,No,4,Under 18,31-60 mins
+PAT-1466,31,Female,General Medicine,DR-114,28-06-2026,18:54:00,59,5,84829.04,Government,Normal,No,3,18-35,31-60 mins
+PAT-1098,41,Male,Neurology,DR-106,13-03-2026,09:09:00,88,1,46433.31,Self-Pay,Normal,No,,36-60,60+ mins
+PAT-1267,49,Male,Emergency,DR-113,02-07-2026,15:25:00,31,14,76805.74,Private,Normal,No,1,36-60,31-60 mins
+PAT-1358,40,Female,Neurology,DR-110,20-10-2026,10:45:00,74,1,21438.3,Private,AMA,No,3,36-60,60+ mins
+PAT-1869,62,Female,General Medicine,DR-101,28-03-2026,01:45:00,14,4,89840.79,Private,Normal,No,2,60+,0-15 mins
+PAT-1799,39,Female,Cardiology,DR-117,25-06-2026,17:34:00,54,0,66329.88,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1381,21,Female,Neurology,DR-118,05-03-2026,05:34:00,8,15,138846.36,,Normal,No,4,18-35,0-15 mins
+PAT-1632,8,Female,Orthopedics,DR-101,12-02-2026,17:51:00,49,3,72444.36,Private,Transferred,Yes,,Under 18,31-60 mins
+PAT-1382,14,Female,Cardiology,DR-110,02-07-2026,10:23:00,91,5,98781.47,Government,Normal,Yes,3,Under 18,60+ mins
+PAT-1491,18,Female,Cardiology,DR-112,16-10-2026,10:45:00,50,2,50186.28,Self-Pay,AMA,No,3,18-35,31-60 mins
+PAT-1119,52,Male,General Medicine,DR-110,09-06-2026,14:00:00,32,10,112006.35,Government,Normal,No,5,36-60,31-60 mins
+PAT-1901,24,Female,Cardiology,DR-115,13-09-2026,11:45:00,40,0,12118.96,Corporate,Normal,Yes,1,18-35,31-60 mins
+PAT-1251,64,Female,General Medicine,DR-118,30-05-2026,11:43:00,77,1,84563.14,Corporate,Normal,No,1,60+,60+ mins
+PAT-1524,70,Male,General Medicine,DR-107,31-07-2026,13:25:00,32,5,86357.2,Self-Pay,Normal,No,3,60+,31-60 mins
+PAT-1010,33,Female,Orthopedics,DR-102,26-03-2026,22:16:00,52,1,64165.39,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1197,32,Female,Orthopedics,DR-107,27-09-2026,14:11:00,45,2,72800.05,Self-Pay,Normal,No,2,18-35,31-60 mins
+PAT-1604,46,Male,Neurology,DR-105,19-01-2026,15:07:00,30,3,25530.16,Self-Pay,Normal,Yes,1,36-60,16-30 mins
+PAT-1082,72,Female,Orthopedics,DR-114,21-09-2026,11:06:00,72,6,55520.74,Self-Pay,Normal,Yes,1,60+,60+ mins
+PAT-1784,52,Female,Pediatrics,DR-113,09-04-2026,17:00:00,66,1,22896.78,Self-Pay,Transferred,Yes,,36-60,60+ mins
+PAT-1588,,Female,General Medicine,DR-113,28-03-2026,09:20:00,64,2,70196.97,Corporate,Normal,No,1,,60+ mins
+PAT-1798,50,Male,Cardiology,DR-105,13-11-2026,15:19:00,13,5,64450.01,Corporate,Normal,Yes,5,36-60,0-15 mins
+PAT-1240,25,Male,Pediatrics,DR-102,27-07-2026,18:42:00,64,11,123661.7,Government,Normal,No,,18-35,60+ mins
+PAT-1291,24,Female,Cardiology,DR-109,24-06-2026,19:11:00,73,9,124012.55,Private,Normal,No,2,18-35,60+ mins
+PAT-1212,67,Female,Orthopedics,DR-103,28-02-2026,15:05:00,19,3,81054.06,Government,Normal,No,2,60+,16-30 mins
+PAT-1718,68,Male,General Medicine,DR-111,20-02-2026,09:49:00,45,2,73258.33,Private,AMA,Yes,1,60+,31-60 mins
+PAT-1360,66,Female,Emergency,DR-111,25-09-2026,23:38:00,15,0,69950.24,Government,AMA,No,2,60+,0-15 mins
+PAT-1450,52,Female,General Medicine,DR-118,03-10-2026,00:53:00,54,1,29533.43,Corporate,Normal,Yes,1,36-60,31-60 mins
+PAT-1228,50,Female,Neurology,DR-118,19-04-2026,12:12:00,62,1,40839.16,Government,Normal,No,2,36-60,60+ mins
+PAT-1951,46,Male,Neurology,DR-109,15-05-2026,11:32:00,71,1,12375.22,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1947,49,Male,Emergency,DR-106,27-07-2026,09:16:00,71,4,36647.81,Government,Normal,No,3,36-60,60+ mins
+PAT-1797,60,Female,Pediatrics,DR-113,29-03-2026,10:53:00,51,4,36545.69,Government,Normal,Yes,1,36-60,31-60 mins
+PAT-1502,14,Female,Neurology,DR-109,06-11-2026,02:07:00,27,6,95806.41,Private,Normal,Yes,5,Under 18,16-30 mins
+PAT-1465,70,Other,Neurology,DR-116,17-06-2026,17:15:00,57,3,47191.74,Self-Pay,Normal,Yes,3,60+,31-60 mins
+PAT-1363,41,Male,Cardiology,DR-110,10-10-2026,07:03:00,35,2,43028.54,Corporate,Normal,No,2,36-60,31-60 mins
+PAT-1469,9,Male,Neurology,DR-114,01-02-2026,18:32:00,64,2,24910.87,Government,Normal,No,5,Under 18,60+ mins
+PAT-1936,,Male,Pediatrics,DR-114,12-02-2026,08:06:00,8,1,32607.77,Corporate,Normal,Yes,3,,0-15 mins
+PAT-1429,57,Male,Cardiology,DR-108,23-02-2026,08:57:00,50,10,123518.38,Self-Pay,AMA,Yes,1,36-60,31-60 mins
+PAT-1008,33,Male,Neurology,DR-103,21-09-2026,16:13:00,45,3,88678.99,Government,AMA,No,3,18-35,31-60 mins
+PAT-1156,48,Female,General Medicine,DR-118,22-04-2026,15:18:00,62,7,44078.09,Government,Normal,No,5,36-60,60+ mins
+PAT-1542,79,Male,General Medicine,DR-114,27-01-2026,10:56:00,41,0,16556.32,Government,Normal,No,5,60+,31-60 mins
+PAT-1441,31,Female,Orthopedics,DR-103,14-08-2026,17:17:00,43,4,34070.36,Private,Normal,No,1,18-35,31-60 mins
+PAT-1483,27,Male,General Medicine,DR-111,19-02-2026,02:20:00,32,4,80301.69,Corporate,Normal,No,,18-35,31-60 mins
+PAT-1423,33,Male,Neurology,DR-115,04-08-2026,12:58:00,31,1,69114.01,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1779,38,Female,Orthopedics,DR-109,07-09-2026,03:17:00,29,4,30506.13,Self-Pay,Home Care,No,2,36-60,16-30 mins
+PAT-1950,30,Male,Neurology,DR-111,01-07-2026,01:31:00,22,2,74456.17,Government,Normal,Yes,1,18-35,16-30 mins
+PAT-1335,50,Male,Cardiology,DR-106,10-01-2026,08:07:00,63,11,57478.37,Self-Pay,Normal,No,5,36-60,60+ mins
+PAT-1577,31,Male,Orthopedics,DR-112,01-09-2026,20:58:00,20,7,35013.12,Government,Normal,No,4,18-35,16-30 mins
+PAT-1935,8,Female,Orthopedics,DR-113,06-06-2026,22:38:00,46,1,28630.05,Self-Pay,Normal,No,5,Under 18,31-60 mins
+PAT-1568,53,Male,General Medicine,DR-101,23-01-2026,18:27:00,51,1,72128.98,Private,Normal,No,3,36-60,31-60 mins
+PAT-1595,55,Male,Emergency,DR-116,21-01-2026,19:30:00,39,0,43810.92,Private,Normal,Yes,5,36-60,31-60 mins
+PAT-1531,61,Male,Orthopedics,DR-113,18-08-2026,16:04:00,61,4,39494.19,Government,Normal,No,5,60+,60+ mins
+PAT-1582,37,Male,Cardiology,DR-111,03-05-2026,10:19:00,91,2,66954.36,Corporate,Normal,Yes,1,36-60,60+ mins
+PAT-1708,17,Male,Emergency,DR-113,04-09-2026,22:08:00,19,1,54249.6,Self-Pay,AMA,No,4,Under 18,16-30 mins
+PAT-1449,34,Male,Emergency,DR-114,23-09-2026,19:20:00,50,3,24899.01,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1454,23,Female,Pediatrics,DR-112,23-07-2026,17:30:00,62,2,60688.41,Private,Normal,No,3,18-35,60+ mins
+PAT-1229,83,Male,Orthopedics,DR-106,21-08-2026,14:28:00,59,2,45968.45,Corporate,Normal,No,5,60+,31-60 mins
+PAT-1353,49,Female,General Medicine,DR-105,24-09-2026,15:06:00,47,6,66960.33,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1729,13,Female,Neurology,DR-111,19-03-2026,06:55:00,21,1,41843.79,Government,Home Care,No,2,Under 18,16-30 mins
+PAT-1213,52,Male,Emergency,DR-106,02-03-2026,21:00:00,31,2,48796.66,Private,Normal,No,4,36-60,31-60 mins
+PAT-1080,52,Female,Cardiology,DR-107,28-05-2026,16:58:00,59,8,56890.39,Private,Normal,Yes,1,36-60,31-60 mins
+PAT-1149,14,Male,Cardiology,DR-102,05-01-2026,16:10:00,24,1,85749.94,Private,Normal,No,3,Under 18,16-30 mins
+PAT-1303,37,Other,Pediatrics,DR-114,11-02-2026,11:08:00,49,2,41336.07,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1629,56,Female,Orthopedics,DR-111,20-08-2026,23:34:00,30,5,61496.39,Corporate,Normal,No,3,36-60,16-30 mins
+PAT-1778,41,Male,General Medicine,DR-115,04-02-2026,07:57:00,23,1,83890.03,Corporate,Normal,No,1,36-60,16-30 mins
+PAT-1507,38,Male,Pediatrics,DR-112,04-07-2026,18:27:00,58,1,64551.36,Corporate,Normal,No,2,36-60,31-60 mins
+PAT-1343,17,Female,General Medicine,DR-116,11-04-2026,08:00:00,5,1,37250.53,Corporate,Home Care,No,5,Under 18,0-15 mins
+PAT-1486,34,Male,Neurology,DR-117,02-10-2026,09:25:00,47,1,43529.57,Government,Normal,No,1,18-35,31-60 mins
+PAT-1712,,Female,General Medicine,DR-102,17-07-2026,17:14:00,81,10,115783.58,Government,Normal,Yes,3,,60+ mins
+PAT-1134,55,Female,Orthopedics,DR-105,03-03-2026,12:10:00,56,2,,Corporate,AMA,No,1,36-60,31-60 mins
+PAT-1704,38,Male,General Medicine,DR-105,21-02-2026,09:23:00,60,6,29141.14,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1312,36,Female,Emergency,DR-101,10-03-2026,00:30:00, ,12,130254.89,Corporate,AMA,No,4,36-60,60+ mins
+PAT-1723,45,Male,Pediatrics,DR-115,28-01-2026,19:58:00,59,1,36597.85,Private,Normal,No,1,36-60,31-60 mins
+PAT-1630,63,Female,Cardiology,DR-108,01-10-2026,07:30:00,25,2,69989.49,Private,Normal,No,1,60+,16-30 mins
+PAT-1001,55,Female,General Medicine,DR-118,14-02-2026,03:05:00,32,5,26215.75,Corporate,Normal,No,2,36-60,31-60 mins
+PAT-1317,33,Other,Pediatrics,DR-102,20-06-2026,09:04:00,48,8,89716.62,Private,Transferred,No,1,18-35,31-60 mins
+PAT-1707,68,Female,Cardiology,DR-113,10-03-2026,15:24:00, ,3,74213.27,Self-Pay,AMA,No,5,60+,60+ mins
+PAT-1548,45,Female,Emergency,DR-118,09-04-2026,09:58:00,78,1,73257.18,,Normal,No,1,36-60,60+ mins
+PAT-1873,66,Female,Neurology,DR-107,18-08-2026,22:06:00,76,2,47769.27,Private,Normal,Yes,2,60+,60+ mins
+PAT-1533,41,Female,Cardiology,DR-102,05-06-2026,10:34:00,39,6,101454.38,Government,Normal,Yes,2,36-60,31-60 mins
+PAT-1478,92,Male,General Medicine,DR-113,21-08-2026,16:42:00,29,5,49296.7,Private,AMA,No,3,60+,16-30 mins
+PAT-1405,65,Other,Emergency,DR-106,25-09-2026,20:12:00,5,3,78540.24,Self-Pay,Normal,No,2,60+,0-15 mins
+PAT-1173,85,Male,Pediatrics,DR-105,07-11-2026,12:39:00,75,1,50374.4,Private,Normal,No,3,60+,60+ mins
+PAT-1126,58,Male,Emergency,DR-108,22-10-2026,17:22:00,79,1,20504.95,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1395,47,Male,Neurology,DR-111,18-10-2026,15:24:00,31,2,,Government,Transferred,No,2,36-60,31-60 mins
+PAT-1421,24,Male,General Medicine,DR-112,26-05-2026,13:49:00,9,2,70051.96,Government,Transferred,No,3,18-35,0-15 mins
+PAT-1553,76,,Emergency,DR-115,16-06-2026,18:25:00,66,21,107863.92,Corporate,Transferred,No,2,60+,60+ mins
+PAT-1904,23,Female,General Medicine,DR-104,17-06-2026,13:12:00,30,3,27922.28,,Transferred,No,4,18-35,16-30 mins
+PAT-1091,5,Male,General Medicine,DR-114,01-06-2026,10:24:00,58,0,80279.29,Corporate,Normal,No,3,Under 18,31-60 mins
+PAT-1940,51,Male,General Medicine,DR-111,20-03-2026,07:23:00,62,,32534.06,Government,Normal,No,5,36-60,60+ mins
+PAT-1182,42,Male,Orthopedics,DR-106,23-08-2026,16:29:00,34,0,33182.24,Self-Pay,Normal,No,5,36-60,31-60 mins
+PAT-1275,33,Female,Pediatrics,DR-102,06-09-2026,05:57:00,9,2,82908.84,Corporate,Normal,No,2,18-35,0-15 mins
+PAT-1896,32,Female,Cardiology,DR-102,17-08-2026,09:32:00,55,3,68491.93,Private,Normal,Yes,3,18-35,31-60 mins
+PAT-1070,17,Female,Pediatrics,DR-108,27-06-2026,13:18:00,34,5,77027.27,Government,Normal,No,5,Under 18,31-60 mins
+PAT-1292,68,Female,General Medicine,DR-112,22-07-2026,07:08:00, ,6,86618.71,Private,Normal,No,5,60+,60+ mins
+PAT-1132,39,Other,Emergency,DR-110,17-11-2026,09:01:00,54,3,54543.15,Corporate,Transferred,No,4,36-60,31-60 mins
+PAT-1301,91,Female,Orthopedics,DR-118,26-05-2026,13:19:00,48,7,46362.28,Self-Pay,Normal,No,3,60+,31-60 mins
+PAT-1425,32,Male,General Medicine,DR-104,24-09-2026,09:30:00,0,2,15147.04,Corporate,Normal,No,4,18-35,0-15 mins
+PAT-1327,67,Male,Cardiology,DR-109,04-06-2026,17:54:00,76,4,102866.83,,Normal,,,60+,60+ mins
+PAT-1145,19,Female,Neurology,DR-110,29-05-2026,13:33:00,67,9,125121.95,Corporate,Normal,No,3,18-35,60+ mins
+PAT-1424,49,Male,General Medicine,DR-104,20-06-2026,18:36:00,42,4,24582.21,Private,Normal,No,2,36-60,31-60 mins
+PAT-1581,24,Male,Pediatrics,DR-111,05-06-2026,15:58:00,5,1,38238.84,Government,Normal,No,5,18-35,0-15 mins
+PAT-1136,47,Female,Neurology,DR-113,19-06-2026,05:30:00,52,16,75189.45,Self-Pay,AMA,No,2,36-60,31-60 mins
+PAT-1451,29,Male,Emergency,DR-103,24-04-2026,10:32:00,84,2,71916.07,Private,Normal,No,2,18-35,60+ mins
+PAT-1165,11,Female,Cardiology,DR-117,14-03-2026,09:53:00,74,2,66526.66,Private,Home Care,No,2,Under 18,60+ mins
+PAT-1029,41,Female,Neurology,DR-116,22-02-2026,14:30:00,41,2,91119.05,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1774,1,Male,General Medicine,DR-118,09-08-2026,06:36:00,18,2,32301.14,Self-Pay,Normal,No,2,Under 18,16-30 mins
+PAT-1194,50,Female,Orthopedics,DR-118,28-06-2026,12:55:00,59,1,11751.19,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1389,56,Female,Emergency,DR-108,18-05-2026,14:02:00,28,2,14314.33,,Normal,Yes,3,36-60,16-30 mins
+PAT-1853,25,Male,General Medicine,DR-109,31-05-2026,17:13:00,50,4,33049.48,Corporate,AMA,No,4,18-35,31-60 mins
+PAT-1170,37,Male,General Medicine,DR-113,07-07-2026,19:04:00,46,0,44617.04,Self-Pay,Normal,No,2,36-60,31-60 mins
+PAT-1706,43,Female,Pediatrics,DR-105,05-04-2026,10:18:00,33,0,52288.05,,Home Care,No,2,36-60,31-60 mins
+PAT-1141,29,Male,General Medicine,DR-116,01-06-2026,11:24:00,44,2,93561.94,Self-Pay,Normal,,3,18-35,31-60 mins
+PAT-1174,56,Female,Cardiology,DR-112,29-10-2026,19:53:00,76,0,41341.29,Private,Transferred,No,3,36-60,60+ mins
+PAT-1007,27,Male,Orthopedics,DR-114,19-04-2026,17:44:00,29,2,93594.97,Corporate,Normal,,5,18-35,16-30 mins
+PAT-1746,66,Female,General Medicine,DR-101,15-05-2026,21:34:00,23,8,69822.8,Private,Normal,No,1,60+,16-30 mins
+PAT-1479,46,Male,General Medicine,DR-105,04-01-2026,20:37:00,11,2,83329.13,Corporate,Normal,No,5,36-60,0-15 mins
+PAT-1074,27,Female,Pediatrics,DR-118,10-04-2026,10:24:00,45,3,97589.07,Private,Normal,Yes,3,18-35,31-60 mins
+PAT-1911,65,Female,Neurology,DR-112,10-02-2026,11:16:00,71,3,61621.76,Private,Normal,No,2,60+,60+ mins
+PAT-1814,61,Male,Cardiology,DR-107,06-08-2026,19:33:00,49,10,55251.73,Government,Normal,No,1,60+,31-60 mins
+PAT-1239,82,Female,Pediatrics,DR-107,03-06-2026,19:40:00,75,1,79915.38,Government,Normal,No,3,60+,60+ mins
+PAT-1146,44,Female,Pediatrics,DR-113,11-05-2026,15:38:00,29,6,83072.9,Private,Normal,Yes,2,36-60,16-30 mins
+PAT-1793,86,Male,Pediatrics,DR-114,05-05-2026,08:35:00,10,1,78818.74,Corporate,Transferred,No,1,60+,0-15 mins
+PAT-1235,,Female,Pediatrics,DR-110,09-05-2026,02:05:00,11,5,98646.24,Private,Normal,No,5,,0-15 mins
+PAT-1221,40,Female,Neurology,DR-102,22-02-2026,16:19:00, ,6,46022.11,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1924,1,Male,Emergency,DR-107,08-08-2026,19:35:00,59,1,65575.84,Corporate,Home Care,No,2,Under 18,31-60 mins
+PAT-1501,32,Female,Orthopedics,DR-107,15-10-2026,09:36:00,93,4,65982.32,Private,Normal,No,2,18-35,60+ mins
+PAT-1133,52,Male,Cardiology,DR-103,26-06-2026,11:48:00,40,5,94206.56,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1938,71,Female,General Medicine,DR-107,14-04-2026,19:27:00, ,1,74518.62,Private,Home Care,No,3,60+,60+ mins
+PAT-1775,43,Female,Emergency,DR-105,18-01-2026,09:29:00,25,0,10499.75,Corporate,Normal,Yes,5,36-60,16-30 mins
+PAT-1186,92,Male,Neurology,DR-112,28-10-2026,12:10:00,93,5,84769,Private,Normal,No,2,60+,60+ mins
+PAT-1042,48,Female,General Medicine,DR-115,08-02-2026,21:55:00,27,3,48183.86,Self-Pay,Normal,No,3,36-60,16-30 mins
+PAT-1697,6,Male,Pediatrics,DR-102,11-09-2026,15:11:00,48,3,61193.15,Corporate,Normal,No,1,Under 18,31-60 mins
+PAT-1109,34,Male,General Medicine,DR-113,08-09-2026,15:40:00,50,1,58907.92,Private,Normal,No,4,18-35,31-60 mins
+PAT-1589,63,Female,Cardiology,DR-114,15-02-2026,10:17:00,53,3,29073.23,Government,Home Care,No,2,60+,31-60 mins
+PAT-1057,51,Male,Neurology,DR-103,08-06-2026,15:21:00,49,2,79718.07,Private,Normal,No,2,36-60,31-60 mins
+PAT-1406,28,Female,General Medicine,DR-113,09-04-2026,09:54:00,62,1,38800.96,Self-Pay,Normal,No,4,18-35,60+ mins
+PAT-1443,21,Male,General Medicine,DR-116,31-05-2026,08:02:00,22,0,10370.38,Self-Pay,AMA,No,4,18-35,16-30 mins
+PAT-1758,40,Female,Neurology,DR-112,20-04-2026,08:09:00,41,4,77892.43,,Normal,Yes,2,36-60,31-60 mins
+PAT-1645,41,Male,Pediatrics,DR-106,12-08-2026,12:54:00,39,3,68786.6,Government,AMA,No,3,36-60,31-60 mins
+PAT-1025,53,Male,Neurology,DR-112,30-09-2026,11:32:00,43,,41074.9,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1468,24,Female,Emergency,DR-105,12-02-2026,18:03:00,38,2,36738.75,Self-Pay,Normal,Yes,3,18-35,31-60 mins
+PAT-1540,29,Female,Pediatrics,DR-116,20-03-2026,19:14:00,37,5,,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1532,33,Male,Orthopedics,DR-115,12-04-2026,15:25:00,43,2,12490.15,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1619,63,Male,General Medicine,DR-101,28-02-2026,09:16:00,30,4,87506.26,Government,Normal,No,4,60+,16-30 mins
+PAT-1695,9,Male,Pediatrics,DR-108,20-10-2026,21:23:00,25,0,69291.17,Private,Normal,No,4,Under 18,16-30 mins
+PAT-1927,51,Male,Pediatrics,DR-117,23-05-2026,09:19:00,86,6,77847.63,Private,Normal,Yes,3,36-60,60+ mins
+PAT-1339,69,Male,General Medicine,DR-108,11-01-2026,19:19:00,27,1,26336.07,Government,Normal,No,2,60+,16-30 mins
+PAT-1052,58,Male,Pediatrics,DR-112,06-02-2026,17:27:00, ,1,53878.87,Corporate,Normal,No,5,36-60,60+ mins
+PAT-1508,0,Female,Pediatrics,DR-112,13-11-2026,08:11:00,58,2,23140.27,Government,Transferred,Yes,3,Under 18,31-60 mins
+PAT-1517,56,Female,Orthopedics,DR-102,15-07-2026,09:40:00,74,1,79166.23,Corporate,Normal,No,3,36-60,60+ mins
+PAT-1921,27,Male,Cardiology,DR-110,19-06-2026,11:55:00,59,2,41478.06,Corporate,Normal,Yes,4,18-35,31-60 mins
+PAT-1782,22,Male,Cardiology,DR-103,14-02-2026,07:29:00,50,2,,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1265,38,Female,Orthopedics,DR-110,13-10-2026,06:31:00,33,2,60632.52,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1818,38,Female,Emergency,DR-101,17-11-2026,10:55:00,62,1,41921.85,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1711,44,Female,General Medicine,DR-103,19-08-2026,17:48:00,80,6,82362.92,Government,Normal,Yes,2,36-60,60+ mins
+PAT-1683,72,Female,General Medicine,DR-113,03-02-2026,17:00:00,80,0,51282.93,Corporate,Normal,No,1,60+,60+ mins
+PAT-1833,59,Female,Pediatrics,DR-117,27-09-2026,12:01:00,27,0,48050.44,Private,Normal,No,,36-60,16-30 mins
+PAT-1519,25,Male,Neurology,DR-104,22-10-2026,21:15:00,5,2,85966.43,Corporate,Normal,Yes,5,18-35,0-15 mins
+PAT-1448,70,Female,Pediatrics,DR-105,04-01-2026,11:41:00,84,3,29756.31,Self-Pay,Normal,No,3,60+,60+ mins
+PAT-1019,32,Male,Emergency,DR-115,01-08-2026,14:45:00,46,1,26372.7,Private,Transferred,Yes,5,18-35,31-60 mins
+PAT-1716,85,Female,Neurology,DR-117,26-01-2026,14:13:00,50,5,92153.9,Government,Normal,No,4,60+,31-60 mins
+PAT-1484,56,Female,General Medicine,DR-113,11-05-2026,16:36:00,11,4,66370.7,Government,Normal,No,,36-60,0-15 mins
+PAT-1569,64,Male,Orthopedics,DR-112,30-05-2026,16:56:00,20,2,46547.9,Government,Normal,No,3,60+,16-30 mins
+PAT-1434,76,Male,Cardiology,DR-108,11-01-2026,03:50:00,48,2,82334.59,Private,Normal,No,4,60+,31-60 mins
+PAT-1368,82,,General Medicine,DR-107,13-02-2026,19:26:00,61,7,45995.14,Government,Normal,No,3,60+,60+ mins
+PAT-1084,49,Female,General Medicine,DR-118,18-03-2026,18:28:00,39,0,9093.63,Private,Normal,No,3,36-60,31-60 mins
+PAT-1062,49,Male,Orthopedics,DR-110,08-08-2026,10:36:00,33,4,100883.65,Private,Normal,Yes,1,36-60,31-60 mins
+PAT-1639,65,Male,General Medicine,DR-110,03-05-2026,09:48:00,64,7,76938.75,Private,Normal,Yes,5,60+,60+ mins
+PAT-1273,9,Female,Emergency,DR-106,10-01-2026,13:11:00,11,0,63474.37,Corporate,Normal,Yes,2,Under 18,0-15 mins
+PAT-1286,67,Male,Orthopedics,DR-101,27-09-2026,08:58:00,57,5,80521.86,Private,Home Care,No,1,60+,31-60 mins
+PAT-1361,26,Male,Neurology,DR-106,24-07-2026,20:43:00,34,1,50748.01,Self-Pay,Normal,No,5,18-35,31-60 mins
+PAT-1355,32,Female,Neurology,DR-117,25-05-2026,20:44:00,67,1,16930.21,Private,Normal,No,3,18-35,60+ mins
+PAT-1457,52,Female,Neurology,DR-104,13-07-2026,08:47:00,50,3,21390.01,,Normal,,5,36-60,31-60 mins
+PAT-1279,34,Male,Cardiology,DR-109,17-09-2026,11:46:00,57,3,52847.36,Private,Normal,No,2,18-35,31-60 mins
+PAT-1013,62,Female,General Medicine,DR-111,15-04-2026,18:32:00,33,2,81149.66,Corporate,Normal,No,3,60+,31-60 mins
+PAT-1183,33,Female,Cardiology,DR-115,03-04-2026,22:43:00,15,0,21189.73,Corporate,AMA,Yes,2,18-35,0-15 mins
+PAT-1369,63,Male,Cardiology,DR-107,26-02-2026,04:25:00,46,2,13139.15,Corporate,Home Care,No,2,60+,31-60 mins
+PAT-1882,53,Female,Cardiology,DR-105,20-07-2026,16:45:00,45,,53798.98,Government,Normal,No,2,36-60,31-60 mins
+PAT-1616,53,Female,Pediatrics,DR-118,05-10-2026,06:45:00,20,2,68155.27,Self-Pay,Normal,No,4,36-60,16-30 mins
+PAT-1224,13,Female,Cardiology,DR-111,21-08-2026,06:07:00,40,2,24761.93,Government,Normal,No,1,Under 18,31-60 mins
+PAT-1573,14,Male,Cardiology,DR-102,13-09-2026,03:44:00,25,5,86868.65,Corporate,Normal,No,,Under 18,16-30 mins
+PAT-1971,50,Male,Emergency,DR-103,22-03-2026,18:44:00,73,3,77203.05,Government,Normal,No,3,36-60,60+ mins
+PAT-1654,55,Female,Cardiology,DR-116,16-07-2026,22:36:00,104,2,74720.95,Corporate,Normal,Yes,1,36-60,60+ mins
+PAT-1546,83,,Cardiology,DR-107,14-06-2026,17:50:00,88,3,81743.03,Corporate,Normal,No,2,60+,60+ mins
+PAT-1583,58,Male,Orthopedics,DR-110,07-05-2026,17:53:00,92,1,73599.72,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1634,54,Female,Pediatrics,DR-111,15-02-2026,13:33:00,51,3,25265.68,Self-Pay,Home Care,No,2,36-60,31-60 mins
+PAT-1177,40,Female,Cardiology,DR-102,31-03-2026,12:12:00,13,4,62765.8,Government,Normal,No,1,36-60,0-15 mins
+PAT-1666,56,Male,General Medicine,DR-117,15-05-2026,20:35:00,31,4,82624.99,Self-Pay,Normal,Yes,5,36-60,31-60 mins
+PAT-1674,63,Female,Cardiology,DR-118,17-05-2026,11:55:00,78,0,9034.54,Corporate,Normal,No,1,60+,60+ mins
+PAT-1586,69,Male,Cardiology,DR-111,23-04-2026,21:24:00,21,3,94698.52,Self-Pay,Normal,Yes,4,60+,16-30 mins
+PAT-1874,46,Male,Orthopedics,DR-101,14-11-2026,12:49:00,50,,55523.14,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1394,14,Female,Neurology,DR-103,28-06-2026,15:57:00,30,1,21052.83,Corporate,Normal,No,5,Under 18,16-30 mins
+PAT-1164,65,Male,Neurology,DR-118,23-04-2026,11:51:00,60,10,99442.81,Self-Pay,Normal,No,1,60+,31-60 mins
+PAT-1249,17,Female,Cardiology,DR-115,01-01-2026,06:57:00,20,4,44265.26,Government,Normal,No,3,Under 18,16-30 mins
+PAT-1635,43,Male,General Medicine,DR-118,24-08-2026,17:01:00,51,6,108084.3,Government,Normal,No,3,36-60,31-60 mins
+PAT-1886,54,Other,General Medicine,DR-109,02-02-2026,22:00:00,43,0,53756.09,Self-Pay,Normal,No,,36-60,31-60 mins
+PAT-1670,47,Male,Neurology,DR-112,12-06-2026,18:18:00,41,0,,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1376,27,Female,Cardiology,DR-109,16-04-2026,08:13:00,48,,83540.38,Self-Pay,Normal,Yes,1,18-35,31-60 mins
+PAT-1413,58,Male,Cardiology,DR-107,07-09-2026,09:37:00,34,2,36665.48,Corporate,AMA,No,3,36-60,31-60 mins
+PAT-1075,49,Female,Neurology,DR-117,22-08-2026,19:08:00,61,3,,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1114,32,Female,Pediatrics,DR-108,11-09-2026,09:40:00,75,9,,Self-Pay,Transferred,No,2,18-35,60+ mins
+PAT-1599,87,Female,Orthopedics,DR-108,12-01-2026,09:32:00,35,1,88774.63,Self-Pay,Normal,No,2,60+,31-60 mins
+PAT-1962,21,Female,Pediatrics,DR-115,27-09-2026,15:20:00,55,8,94965.01,Self-Pay,Normal,No,2,18-35,31-60 mins
+PAT-1391,38,Male,Orthopedics,DR-111,18-08-2026,10:23:00,34,12,58841.08,Corporate,Home Care,No,4,36-60,31-60 mins
+PAT-1105,48,Male,Emergency,DR-117,18-07-2026,08:24:00,46,2,55371.17,Government,Normal,No,5,36-60,31-60 mins
+PAT-1115,41,Male,Neurology,DR-113,17-09-2026,16:49:00,74,5,30882.72,Government,Normal,No,3,36-60,60+ mins
+PAT-1418,66,Female,Emergency,DR-115,09-09-2026,22:16:00,45,5,62305.69,Self-Pay,Transferred,Yes,5,60+,31-60 mins
+PAT-1526,52,Female,Neurology,DR-105,02-02-2026,06:46:00,55,9,116860.17,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1458,22,Male,General Medicine,DR-107,21-02-2026,16:30:00,12,4,38058.12,Self-Pay,Transferred,Yes,4,18-35,0-15 mins
+PAT-1410,45,Male,Emergency,DR-112,24-07-2026,17:31:00,91,0,39457.58,Private,Home Care,No,1,36-60,60+ mins
+PAT-1093,56,Male,General Medicine,DR-106,24-02-2026,13:15:00,70,2,78570.4,Corporate,Home Care,No,2,36-60,60+ mins
+PAT-1931,29,Female,Neurology,DR-113,15-05-2026,17:18:00,53,0,55415.02,Government,Normal,Yes,5,18-35,31-60 mins
+PAT-1090,92,Female,Cardiology,DR-107,23-07-2026,14:49:00,68,4,73668.23,Self-Pay,Normal,,1,60+,60+ mins
+PAT-1337,37,Male,Orthopedics,DR-111,15-06-2026,08:13:00,38,2,46228,Private,Normal,Yes,2,36-60,31-60 mins
+PAT-1232,92,Male,Cardiology,DR-106,30-10-2026,16:23:00,44,2,69014.7,Private,Normal,No,4,60+,31-60 mins
+PAT-1922,54,Female,Emergency,DR-105,04-08-2026,11:08:00,40,1,11251.13,Private,Home Care,No,1,36-60,31-60 mins
+PAT-1934,40,Female,Emergency,DR-111,23-07-2026,17:44:00,99,19,151658.33,Government,Normal,No,2,36-60,60+ mins
+PAT-1606,29,Male,Cardiology,DR-109,01-08-2026,19:21:00,85,7,53041.95,Self-Pay,Normal,No,3,18-35,60+ mins
+PAT-1594,61,Female,Neurology,DR-115,10-05-2026,12:29:00,51,3,,Government,Transferred,No,3,60+,31-60 mins
+PAT-1612,34,Female,Emergency,DR-106,16-03-2026,13:44:00,27,2,87713.61,Private,Normal,No,4,18-35,16-30 mins
+PAT-1095,81,Male,Emergency,DR-105,23-07-2026,10:36:00,82,4,51994.58,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1012,35,Male,Orthopedics,DR-103,03-10-2026,09:59:00,74,8,57897.75,Corporate,Normal,No,2,18-35,60+ mins
+PAT-1397,0,Female,Pediatrics,DR-111,08-01-2026,12:09:00,70,1,72133.4,Self-Pay,Normal,No,,Under 18,60+ mins
+PAT-1534,51,Female,General Medicine,DR-107,01-03-2026,00:15:00,9,5,51617.68,Corporate,Normal,No,5,36-60,0-15 mins
+PAT-1044,52,Male,Pediatrics,DR-105,01-08-2026,18:39:00,54,1,36939.25,Government,Normal,No,3,36-60,31-60 mins
+PAT-1043,42,Female,Cardiology,DR-111,09-11-2026,06:52:00,40,1,60211.49,Private,Normal,Yes,5,36-60,31-60 mins
+PAT-1330,32,Female,Cardiology,DR-116,25-02-2026,21:40:00,43,6,37210.15,Private,Normal,No,4,18-35,31-60 mins
+PAT-1168,23,Male,Neurology,DR-116,18-03-2026,09:49:00,63,2,21679.09,Private,Normal,Yes,2,18-35,60+ mins
+PAT-1498,22,Female,Cardiology,DR-106,16-06-2026,22:41:00,34,2,71160.1,Self-Pay,AMA,No,3,18-35,31-60 mins
+PAT-1877,45,Female,Cardiology,DR-110,10-08-2026,19:21:00,51,1,35999.65,Government,Normal,No,4,36-60,31-60 mins
+PAT-1598,51,Female,Cardiology,DR-104,10-02-2026,18:21:00,68,1,,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1757,58,Male,General Medicine,DR-104,22-04-2026,13:40:00,14,3,28733.95,Private,Normal,,4,36-60,0-15 mins
+PAT-1101,37,Male,Cardiology,DR-112,02-10-2026,19:06:00,57,2,64524.49,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1427,18,Female,Neurology,DR-115,22-01-2026,10:08:00,25,3,,Self-Pay,Transferred,No,2,18-35,16-30 mins
+PAT-1179,57,Male,Orthopedics,DR-115,13-07-2026,17:48:00,60,3,71913.16,Private,Normal,No,2,36-60,31-60 mins
+PAT-1445,32,Female,Cardiology,DR-108,16-08-2026,19:23:00,60,4,25883.05,Corporate,Normal,Yes,2,18-35,31-60 mins
+PAT-1417,41,Female,Neurology,DR-111,11-01-2026,09:04:00,72,2,11312.78,Corporate,Normal,No,3,36-60,60+ mins
+PAT-1871,66,Female,Pediatrics,DR-110,17-04-2026,17:15:00,59,10,117458.46,Government,Normal,No,5,60+,31-60 mins
+PAT-1883,30,Male,Cardiology,DR-109,25-05-2026,21:19:00,22,2,18778.34,Self-Pay,Normal,No,4,18-35,16-30 mins
+PAT-1681,23,Male,General Medicine,DR-102,03-03-2026,03:08:00,31,8,114781.81,Government,Normal,Yes,2,18-35,31-60 mins
+PAT-1178,33,Male,General Medicine,DR-103,16-02-2026,17:35:00,15,0,24588.41,Government,Normal,No,1,18-35,0-15 mins
+PAT-1396,40,Female,Cardiology,DR-109,05-04-2026,07:57:00,57,1,22583.54,Corporate,Normal,Yes,5,36-60,31-60 mins
+PAT-1912,40,Female,Neurology,DR-116,31-08-2026,10:37:00,62,2,11552.22,Self-Pay,Normal,Yes,5,36-60,60+ mins
+PAT-1794,49,Male,Neurology,DR-106,23-07-2026,09:35:00,55,1,6068.51,Government,AMA,No,2,36-60,31-60 mins
+PAT-1961,52,Male,General Medicine,DR-109,09-10-2026,08:34:00,6,1,6066.27,Government,Normal,Yes,1,36-60,0-15 mins
+PAT-1685,65,Female,Emergency,DR-117,24-02-2026,09:55:00,84,2,11132.72,,Normal,No,2,60+,60+ mins
+PAT-1384,13,Female,Cardiology,DR-111,12-03-2026,16:15:00,44,3,59985.39,Government,Normal,No,2,Under 18,31-60 mins
+PAT-1957,55,Female,Emergency,DR-101,22-10-2026,14:45:00,10,1,80372.76,Corporate,Normal,Yes,,36-60,0-15 mins
+PAT-1752,,Female,Orthopedics,DR-111,05-04-2026,15:20:00,49,4,51337.45,Corporate,AMA,No,3,,31-60 mins
+PAT-1258,12,Female,Cardiology,DR-118,09-09-2026,18:53:00,86,8,99277.98,Private,Normal,No,2,Under 18,60+ mins
+PAT-1539,60,Female,Pediatrics,DR-101,15-07-2026,06:24:00,28,18,101247.26,,AMA,Yes,5,36-60,16-30 mins
+PAT-1336,70,Male,Orthopedics,DR-113,07-06-2026,15:03:00,9,9,119556.52,Government,Normal,No,2,60+,0-15 mins
+PAT-1016,25,Male,General Medicine,DR-112,18-09-2026,22:34:00,6,2,83732.71,,Normal,No,5,18-35,0-15 mins
+PAT-1325,57,Male,General Medicine,DR-116,18-05-2026,15:50:00,54,0,18450.54,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1759,14,Male,Orthopedics,DR-118,24-08-2026,08:38:00,49,1,73378.3,Government,Normal,No,3,Under 18,31-60 mins
+PAT-1223,63,Female,Orthopedics,DR-118,10-02-2026,17:29:00,79,4,86496.27,Private,Normal,No,1,60+,60+ mins
+PAT-1180,26,Female,Orthopedics,DR-111,08-02-2026,08:20:00,36,2,32967.83,Government,Normal,No,2,18-35,31-60 mins
+PAT-1771,48,Male,Orthopedics,DR-109,22-05-2026,10:36:00,82,2,32526.83,Government,Normal,No,3,36-60,60+ mins
+PAT-1023,23,Female,Pediatrics,DR-111,22-06-2026,11:48:00,33,5,93715.06,Private,Normal,No,2,18-35,31-60 mins
+PAT-1357,62,Female,Cardiology,DR-103,26-08-2026,16:17:00,23,2,11468.8,Private,Normal,No,5,60+,16-30 mins
+PAT-1667,24,,General Medicine,DR-108,18-05-2026,07:23:00,60,3,42158.04,Self-Pay,Normal,No,2,18-35,31-60 mins
+PAT-1862,76,Male,Emergency,DR-116,13-04-2026,17:57:00,43,4,40990.59,Government,Normal,Yes,5,60+,31-60 mins
+PAT-1341,77,Male,Neurology,DR-102,14-03-2026,08:11:00,53,4,97306.36,Private,Normal,No,2,60+,31-60 mins
+PAT-1432,28,Female,Cardiology,DR-113,03-07-2026,19:18:00,37,2,81741.8,Self-Pay,Normal,No,3,18-35,31-60 mins
+PAT-1552,29,Female,Neurology,DR-103,13-06-2026,19:23:00,52,1,86101.22,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1834,65,Female,Pediatrics,DR-107,21-07-2026,17:08:00,69,1,87800.56,Self-Pay,Normal,Yes,1,60+,60+ mins
+PAT-1204,0,Female,General Medicine,DR-101,12-07-2026,16:02:00,16,9,58758.12,Self-Pay,Normal,No,3,Under 18,16-30 mins
+PAT-1631,53,Male,Cardiology,DR-118,11-03-2026,05:31:00,68,0,19912.4,Government,Normal,No,2,36-60,60+ mins
+PAT-1094,39,Male,Emergency,DR-118,01-09-2026,01:10:00,29,1,59849.75,Private,Transferred,No,1,36-60,16-30 mins
+PAT-1559,48,Female,Emergency,DR-113,12-10-2026,12:20:00,43,2,33541.78,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1069,46,Female,General Medicine,DR-116,27-09-2026,11:36:00,101,3,68635.27,Self-Pay,AMA,No,2,36-60,60+ mins
+PAT-1623,54,Male,Cardiology,DR-108,25-05-2026,09:42:00,50,4,96689.96,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1285,44,Male,General Medicine,DR-109,25-03-2026,12:57:00,66,1,35769.43,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1845,63,Male,General Medicine,DR-117,19-05-2026,10:29:00,65,3,68365.85,Private,Home Care,Yes,4,60+,60+ mins
+PAT-1435,26,Female,Cardiology,DR-108,29-04-2026,01:26:00,30,1,,Private,Normal,No,2,18-35,16-30 mins
+PAT-1154,67,Female,Neurology,DR-114,24-02-2026,09:07:00,82,2,48663.34,Self-Pay,Normal,No,2,60+,60+ mins
+PAT-1076,,Other,Neurology,DR-101,02-11-2026,21:50:00,20,15,87999.86,Corporate,Normal,Yes,,,16-30 mins
+PAT-1731,62,Female,Emergency,DR-110,15-01-2026,15:56:00,31,2,93731.25,Corporate,Home Care,No,4,60+,31-60 mins
+PAT-1447,0,Female,Pediatrics,DR-113,13-10-2026,10:21:00,82,1,55388.41,Private,Transferred,No,2,Under 18,60+ mins
+PAT-1189,18,Female,Orthopedics,DR-118,11-07-2026,19:27:00,65,1,67549.34,Corporate,Normal,Yes,5,18-35,60+ mins
+PAT-1272,25,Female,General Medicine,DR-108,16-11-2026,07:54:00,44,8,60325.97,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1237,41,,Cardiology,DR-104,15-08-2026,07:04:00,30,3,16566.86,Private,Normal,,,36-60,16-30 mins
+PAT-1488,46,Male,Emergency,DR-115,06-05-2026,12:15:00,41,19,128767.95,Self-Pay,Transferred,No,1,36-60,31-60 mins
+PAT-1118,41,Male,Pediatrics,DR-116,06-07-2026,08:59:00,70,1,73060.14,Corporate,Normal,No,3,36-60,60+ mins
+PAT-1944,,Female,General Medicine,DR-112,17-02-2026,13:57:00,44,1,51163.68,Government,AMA,No,5,,31-60 mins
+PAT-1513,39,Female,Orthopedics,DR-118,06-03-2026,21:53:00,30,4,92421.11,Corporate,Home Care,No,5,36-60,16-30 mins
+PAT-1826,70,Male,General Medicine,DR-101,28-10-2026,14:09:00,49,7,105273.44,Government,Normal,No,2,60+,31-60 mins
+PAT-1592,9,Female,General Medicine,DR-104,08-05-2026,15:02:00,38,,44474.52,Corporate,Normal,Yes,5,Under 18,31-60 mins
+PAT-1127,50,Female,Emergency,DR-102,16-02-2026,15:01:00,25,0,18322.28,Government,AMA,No,2,36-60,16-30 mins
+PAT-1117,72,Male,General Medicine,DR-104,16-01-2026,11:33:00,75,2,58650.41,Corporate,Normal,No,1,60+,60+ mins
+PAT-1474,57,Male,General Medicine,DR-109,23-10-2026,03:32:00,45,0,59752.23,Government,Normal,No,2,36-60,31-60 mins
+PAT-1694,77,Male,Orthopedics,DR-115,17-03-2026,07:28:00,39,6,,Private,AMA,No,3,60+,31-60 mins
+PAT-1058,71,Female,Emergency,DR-117,04-10-2026,19:02:00,39,8,89105.63,Government,AMA,No,1,60+,31-60 mins
+PAT-1864,29,Female,General Medicine,DR-104,09-09-2026,08:49:00,43,3,60356.81,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1913,41,Male,Neurology,DR-108,21-09-2026,18:35:00,49,3,72896.66,Corporate,Normal,Yes,3,36-60,31-60 mins
+PAT-1370,48,Male,Cardiology,DR-104,25-02-2026,08:22:00,52,6,48248.16,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1269,49,Female,Emergency,DR-110,19-07-2026,07:43:00,17,2,55539.26,Government,Normal,Yes,3,36-60,16-30 mins
+PAT-1047,57,Female,Pediatrics,DR-111,08-11-2026,08:39:00,94,1,,Self-Pay,Normal,Yes,3,36-60,60+ mins
+PAT-1350,56,Male,Cardiology,DR-116,21-02-2026,10:12:00,54,1,79165.54,Private,AMA,Yes,4,36-60,31-60 mins
+PAT-1196,86,Male,Pediatrics,DR-101,17-04-2026,20:53:00,64,2,15568.47,Corporate,AMA,Yes,1,60+,60+ mins
+PAT-1429,57,Female,Emergency,DR-108,23-02-2026,08:57:00,50,10,123518.38,Self-Pay,AMA,No,1,36-60,31-60 mins
+PAT-1835,85,Female,Orthopedics,DR-107,09-09-2026,17:55:00, ,,23379.47,,Normal,No,2,60+,60+ mins
+PAT-1737,0,Female,Pediatrics,DR-109,08-03-2026,08:06:00,17,6,77106.43,Government,Normal,No,1,Under 18,16-30 mins
+PAT-1264,65,Female,Cardiology,DR-106,03-10-2026,17:59:00,54,6,87597.63,Government,Home Care,No,4,60+,31-60 mins
+PAT-1444,62,Female,General Medicine,DR-117,22-10-2026,17:34:00,44,2,54567.66,Corporate,Normal,No,3,60+,31-60 mins
+PAT-1676,27,Female,General Medicine,DR-118,15-04-2026,20:17:00,15,5,85549.1,Government,Normal,No,3,18-35,0-15 mins
+PAT-1305,45,Male,Emergency,DR-110,21-04-2026,17:00:00,59,0,36367.53,Corporate,AMA,No,5,36-60,31-60 mins
+PAT-1342,11,Male,General Medicine,DR-112,23-07-2026,12:27:00,67,19,150487.09,,Normal,No,3,Under 18,60+ mins
+PAT-1967,45,Male,Cardiology,DR-112,03-04-2026,21:07:00,32,0,22722.61,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1150,51,Female,Neurology,DR-106,23-02-2026,15:51:00,40,27,174045.48,Private,Transferred,No,4,36-60,31-60 mins
+PAT-1125,29,Female,General Medicine,DR-113,03-07-2026,17:22:00,49,1,38429.84,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1787,86,Other,General Medicine,DR-105,29-07-2026,15:18:00,35,1,37478.1,Self-Pay,Normal,No,2,60+,31-60 mins
+PAT-1051,24,Male,Pediatrics,DR-112,09-08-2026,16:37:00,43,4,52504.49,Private,Home Care,No,,18-35,31-60 mins
+PAT-1354,25,Male,General Medicine,DR-113,31-01-2026,10:52:00,54,1,84025.15,Private,Normal,Yes,2,18-35,31-60 mins
+PAT-1928,53,Male,General Medicine,DR-103,14-04-2026,09:01:00, ,3,32822.58,Corporate,Normal,,2,36-60,60+ mins
+PAT-1143,52,Male,Neurology,DR-105,12-03-2026,10:36:00,88,2,82509.89,Private,Normal,Yes,1,36-60,60+ mins
+PAT-1471,45,Male,General Medicine,DR-106,01-06-2026,12:05:00,70,16,102629.74,Corporate,Normal,Yes,1,36-60,60+ mins
+PAT-1400,39,Male,Cardiology,DR-107,29-08-2026,10:50:00,61,1,64770.22,Private,AMA,No,3,36-60,60+ mins
+PAT-1626,51,Female,General Medicine,DR-118,04-05-2026,16:34:00,33,1,66843.49,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1321,35,Female,Pediatrics,DR-102,11-09-2026,00:14:00,39,7,73142.31,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1020,57,Female,Orthopedics,DR-111,15-08-2026,17:32:00,70,5,61233.79,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1810,15,Female,Pediatrics,DR-116,20-09-2026,13:55:00,35,1,45943.58,Corporate,Normal,No,5,Under 18,31-60 mins
+PAT-1791,37,Male,Pediatrics,DR-115,20-03-2026,11:39:00,65,11,99043.17,Government,Normal,Yes,4,36-60,60+ mins
+PAT-1809,21,Male,Orthopedics,DR-106,07-08-2026,13:32:00,48,1,82286.33,Government,Normal,No,1,18-35,31-60 mins
+PAT-1408,51,Female,Cardiology,DR-107,27-08-2026,10:14:00,43,2,60750.46,Private,Normal,No,4,36-60,31-60 mins
+PAT-1538,17,Male,General Medicine,DR-110,16-09-2026,08:12:00,15,1,8113.36,Government,Normal,No,1,Under 18,0-15 mins
+PAT-1621,56,Female,General Medicine,DR-114,26-01-2026,12:10:00,58,7,71305.43,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1039,42,Male,Pediatrics,DR-106,29-03-2026,15:24:00,42,0,13450.33,Self-Pay,Normal,Yes,5,36-60,31-60 mins
+PAT-1176,31,Male,General Medicine,DR-117,25-07-2026,17:39:00,65,1,,Private,AMA,Yes,3,18-35,60+ mins
+PAT-1246,73,Female,Neurology,DR-112,19-05-2026,08:44:00,5,0,40372.11,Self-Pay,Normal,No,5,60+,0-15 mins
+PAT-1829,61,Female,General Medicine,DR-103,19-07-2026,08:01:00,30,6,101156.59,Self-Pay,AMA,No,5,60+,16-30 mins
+PAT-1668,50,Female,Orthopedics,DR-102,09-01-2026,09:54:00,68,7,56670.48,,Normal,No,2,36-60,60+ mins
+PAT-1755,34,Male,Neurology,DR-116,25-01-2026,09:10:00,33,2,67004.91,Corporate,Transferred,No,4,18-35,31-60 mins
+PAT-1859,37,Male,Cardiology,DR-116,30-09-2026,17:30:00,59,2,18658.17,Government,Normal,No,3,36-60,31-60 mins
+PAT-1155,52,Female,Emergency,DR-116,18-09-2026,19:44:00,41,3,25719.88,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1288,36,Female,Orthopedics,DR-110,20-03-2026,13:27:00,66,3,90461.81,Self-Pay,AMA,No,2,36-60,60+ mins
+PAT-1603,42,Female,Neurology,DR-106,21-09-2026,15:44:00,52,1,34277.91,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1570,35,Female,Pediatrics,DR-107,22-07-2026,11:07:00,54,1,49384,Self-Pay,Normal,No,3,18-35,31-60 mins
+PAT-1744,,Female,Neurology,DR-105,13-08-2026,18:08:00,75,1,37139.71,Government,Normal,No,1,,60+ mins
+PAT-1018,23,Male,Emergency,DR-114,24-10-2026,10:28:00,57,6,68011.05,Government,Normal,No,2,18-35,31-60 mins
+PAT-1128,57,Male,Orthopedics,DR-104,22-06-2026,08:10:00,70,1,59378.71,Self-Pay,Home Care,No,1,36-60,60+ mins
+PAT-1323,36,Male,Emergency,DR-106,27-09-2026,23:56:00,53,4,29394.19,Government,Normal,No,4,36-60,31-60 mins
+PAT-1256,78,Male,Orthopedics,DR-113,10-04-2026,15:32:00,36,1,36148.92,Corporate,Normal,No,4,60+,31-60 mins
+PAT-1658,38,Female,Emergency,DR-108,28-02-2026,08:43:00,23,2,38762.35,Corporate,Normal,Yes,1,36-60,16-30 mins
+PAT-1965,61,Female,Neurology,DR-111,10-01-2026,19:08:00,86,7,41002.44,Private,Normal,No,3,60+,60+ mins
+PAT-1191,34,Female,Orthopedics,DR-106,09-04-2026,09:24:00,39,1,70140.16,Corporate,Home Care,No,2,18-35,31-60 mins
+PAT-1116,37,Female,General Medicine,DR-108,30-01-2026,20:07:00,39,8,63325.72,Government,Normal,No,3,36-60,31-60 mins
+PAT-1617,36,Male,Cardiology,DR-102,29-08-2026,11:06:00,58,1,72307.94,Government,Transferred,No,1,36-60,31-60 mins
+PAT-1607,,Male,Cardiology,DR-117,21-05-2026,19:37:00,78,4,55817.29,Private,Normal,No,1,,60+ mins
+PAT-1181,13,Other,General Medicine,DR-116,11-11-2026,18:02:00,58,2,36837.31,Self-Pay,Home Care,No,5,Under 18,31-60 mins
+PAT-1302,12,Male,Pediatrics,DR-101,21-08-2026,09:47:00,23,5,76416.65,Government,Normal,No,5,Under 18,16-30 mins
+PAT-1760,71,Male,Cardiology,DR-116,11-08-2026,17:34:00,69,2,50452.78,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1713,42,Male,Neurology,DR-106,23-05-2026,19:23:00,52,7,101958.63,Self-Pay,Normal,No,5,36-60,31-60 mins
+PAT-1724,13,Male,Pediatrics,DR-101,22-10-2026,17:04:00,25,1,64794.58,Self-Pay,Normal,No,4,Under 18,16-30 mins
+PAT-1686,83,Female,Orthopedics,DR-112,10-07-2026,18:15:00,46,1,17427.74,Corporate,Normal,No,5,60+,31-60 mins
+PAT-1067,28,Female,Pediatrics,DR-101,06-04-2026,11:35:00,40,12,114287.16,Self-Pay,Home Care,No,4,18-35,31-60 mins
+PAT-1518,57,Male,General Medicine,DR-117,18-06-2026,18:22:00,51,1,73300.29,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1159,58,Female,General Medicine,DR-107,31-05-2026,22:04:00,59,0,32996.05,Self-Pay,Normal,No,,36-60,31-60 mins
+PAT-1046,29,Female,Cardiology,DR-111,09-01-2026,05:47:00,59,0,38930.98,Private,Normal,No,1,18-35,31-60 mins
+PAT-1910,25,Female,Orthopedics,DR-118,01-08-2026,17:20:00,68,1,79885.39,Corporate,Normal,No,3,18-35,60+ mins
+PAT-1158,25,Male,Neurology,DR-113,02-05-2026,17:44:00,50,1,83361.48,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1852,47,,General Medicine,DR-113,09-05-2026,17:34:00,43,2,29428.2,Corporate,Normal,No,,36-60,31-60 mins
+PAT-1172,17,,Emergency,DR-103,21-04-2026,23:55:00,31,0,13416.46,Government,Normal,No,5,Under 18,31-60 mins
+PAT-1017,36,Male,General Medicine,DR-107,06-07-2026,20:58:00,74,2,81309.28,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1512,58,Male,Orthopedics,DR-107,23-10-2026,23:29:00,58,2,33821.98,Self-Pay,Transferred,No,4,36-60,31-60 mins
+PAT-1049,47,Female,General Medicine,DR-117,19-04-2026,12:54:00,45,4,50191.35,Government,AMA,No,,36-60,31-60 mins
+PAT-1972,81,Male,Orthopedics,DR-108,12-11-2026,19:34:00,46,0,73347.08,Private,Transferred,Yes,,60+,31-60 mins
+PAT-1941,,Female,Emergency,DR-118,24-01-2026,22:00:00,61,5,46567.11,Private,Home Care,No,3,,60+ mins
+PAT-1516,75,Female,General Medicine,DR-104,27-10-2026,08:28:00,87,5,51343.7,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1953,56,Female,Emergency,DR-110,12-01-2026,09:08:00,73,6,70753.67,Private,Home Care,No,3,36-60,60+ mins
+PAT-1481,47,Male,General Medicine,DR-115,21-01-2026,11:09:00,84,11,118841.79,Private,Normal,No,3,36-60,60+ mins
+PAT-1284,10,Male,General Medicine,DR-102,07-03-2026,21:17:00,55,1,79224.19,Self-Pay,Normal,Yes,2,Under 18,31-60 mins
+PAT-1719,65,Male,Cardiology,DR-101,21-07-2026,10:05:00,64,2,,Private,Normal,,,60+,60+ mins
+PAT-1878,52,Female,Cardiology,DR-106,05-07-2026,09:49:00,58,2,41664.89,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1226,49,Female,Orthopedics,DR-113,17-06-2026,16:05:00,82,4,67994.12,Private,Normal,No,2,36-60,60+ mins
+PAT-1027,1,Male,Orthopedics,DR-116,12-10-2026,16:41:00,49,1,7439.81,Corporate,Normal,No,3,Under 18,31-60 mins
+PAT-1955,49,Male,Emergency,DR-116,11-05-2026,17:22:00,64,2,55988.24,Corporate,Home Care,No,,36-60,60+ mins
+PAT-1438,73,Male,Neurology,DR-116,10-01-2026,11:02:00,73,3,70103.8,,Normal,No,3,60+,60+ mins
+PAT-1952,50,Female,Orthopedics,DR-102,26-10-2026,19:28:00,46,2,83454.81,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1365,25,Female,General Medicine,DR-101,06-08-2026,20:08:00,29,3,98329.19,Private,Normal,No,5,18-35,16-30 mins
+PAT-1230,49,Female,Emergency,DR-105,27-09-2026,22:49:00,36,9,92940.9,Private,Normal,No,5,36-60,31-60 mins
+PAT-1038,38,Female,Neurology,DR-111,17-11-2026,17:55:00,69,2,30103.32,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1966,44,Female,General Medicine,DR-105,11-03-2026,10:02:00,45,1,87605.81,Government,Normal,No,5,36-60,31-60 mins
+PAT-1375,45,Male,General Medicine,DR-104,12-08-2026,11:59:00,93,3,,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1470,89,Female,General Medicine,DR-106,14-02-2026,15:01:00,14,3,46273.22,Government,Normal,No,2,60+,0-15 mins
+PAT-1968,9,Female,Orthopedics,DR-107,18-05-2026,05:51:00,46,0,39393.73,Government,Normal,No,4,Under 18,31-60 mins
+PAT-1851,59,Male,General Medicine,DR-101,30-08-2026,14:43:00,10,3,77180.56,Corporate,Normal,Yes,1,36-60,0-15 mins
+PAT-1705,58,Female,General Medicine,DR-109,24-03-2026,17:19:00,48,10,83498.52,Private,AMA,No,2,36-60,31-60 mins
+PAT-1842,55,Male,General Medicine,DR-101,15-02-2026,17:11:00,45,5,106682.13,Private,Normal,Yes,,36-60,31-60 mins
+PAT-1195,56,Male,Pediatrics,DR-117,12-09-2026,08:18:00,17,9,85687.25,Government,Normal,Yes,5,36-60,16-30 mins
+PAT-1855,35,Female,Orthopedics,DR-106,25-05-2026,16:44:00,5,4,38047.97,Self-Pay,Normal,Yes,5,18-35,0-15 mins
+PAT-1865,27,Female,General Medicine,DR-114,19-10-2026,01:56:00,16,4,41931.24,Private,Normal,No,1,18-35,16-30 mins
+PAT-1504,51,Female,Emergency,DR-101,05-01-2026,11:16:00,69,4,63952.42,Government,Normal,No,1,36-60,60+ mins
+PAT-1970,67,Male,Orthopedics,DR-113,11-08-2026,16:21:00,91,4,77064.88,Government,Transferred,No,2,60+,60+ mins
+PAT-1831,47,Female,Pediatrics,DR-107,04-04-2026,15:20:00,20,4,58772.12,Corporate,Normal,No,3,36-60,16-30 mins
+PAT-1580,53,Male,Emergency,DR-105,03-09-2026,17:56:00,87,1,59051.26,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1969,58,Male,Cardiology,DR-111,16-10-2026,09:48:00,98,5,54872.62,Private,Normal,No,1,36-60,60+ mins
+PAT-1163,76,Female,Neurology,DR-108,13-05-2026,12:25:00,56,,62220.44,Private,Normal,No,5,60+,31-60 mins
+PAT-1909,55,Female,Emergency,DR-105,20-06-2026,17:37:00,38,1,22556.04,Government,Normal,,3,36-60,31-60 mins
+PAT-1153,,Female,Emergency,DR-115,24-06-2026,05:14:00,64,1,70079.27,Self-Pay,Normal,No,3,,60+ mins
+PAT-1802,55,Male,Cardiology,DR-113,30-05-2026,09:36:00,87,1,51203.75,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1939,59,Male,Cardiology,DR-111,25-01-2026,17:14:00,34,3,87866.3,Government,Normal,No,5,36-60,31-60 mins
+PAT-1756,70,Male,Emergency,DR-102,02-07-2026,18:59:00,49,7,111160.25,,Transferred,Yes,1,60+,31-60 mins
+PAT-1112,57,Male,Orthopedics,DR-105,02-09-2026,11:46:00,62,6,59191.4,Corporate,Normal,Yes,,36-60,60+ mins
+PAT-1227,48,Male,Emergency,DR-114,26-06-2026,14:39:00,48,4,30150.9,Self-Pay,Home Care,No,3,36-60,31-60 mins
+PAT-1689,44,Male,General Medicine,DR-107,07-11-2026,18:58:00,68,1,76000.61,Corporate,Normal,No,,36-60,60+ mins
+PAT-1104,41,Male,Emergency,DR-118,06-04-2026,09:07:00,56,3,68365.57,Corporate,Normal,Yes,3,36-60,31-60 mins
+PAT-1422,28,Female,Cardiology,DR-110,30-03-2026,16:20:00,82,2,74599.64,Corporate,Normal,No,2,18-35,60+ mins
+PAT-1420,48,Female,Emergency,DR-112,28-05-2026,01:59:00,16,1,,Government,Normal,Yes,2,36-60,16-30 mins
+PAT-1751,47,Female,Orthopedics,DR-111,13-04-2026,09:23:00,78,2,33116.35,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1587,52,Male,Pediatrics,DR-113,17-08-2026,07:05:00,30,7,45557.19,,Normal,No,5,36-60,16-30 mins
+PAT-1781,55,Male,Pediatrics,DR-111,16-09-2026,06:09:00,55,2,90308.08,Self-Pay,Normal,No,2,36-60,31-60 mins
+PAT-1673,49,Male,General Medicine,DR-101,17-11-2026,07:24:00,16,2,53885.81,Corporate,Normal,No,4,36-60,16-30 mins
+PAT-1120,84,Female,Emergency,DR-101,21-06-2026,16:54:00,54,0,83590.16,Private,Normal,No,5,60+,31-60 mins
+PAT-1054,38,Female,Orthopedics,DR-115,16-10-2026,12:59:00,85,4,101875.42,Self-Pay,Normal,No,1,36-60,60+ mins
+PAT-1152,39,Female,Emergency,DR-118,13-07-2026,09:29:00,26,1,13349.66,Self-Pay,Normal,No,1,36-60,16-30 mins
+PAT-1404,48,Female,Emergency,DR-112,17-04-2026,13:01:00,63,7,85244.51,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1946,56,Male,Neurology,DR-109,06-02-2026,12:31:00,100,4,,Private,Normal,No,2,36-60,60+ mins
+PAT-1208,39,Female,General Medicine,DR-104,09-03-2026,17:39:00,49,6,79632.23,Government,Normal,,5,36-60,31-60 mins
+PAT-1659,9,Male,General Medicine,DR-105,08-01-2026,00:34:00,6,8,56196.34,Government,Normal,No,3,Under 18,0-15 mins
+PAT-1844,44,Female,Pediatrics,DR-114,01-10-2026,20:48:00,43,1,61792.91,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1763,35,Male,Cardiology,DR-110,24-07-2026,18:30:00,52,1,32204.89,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1009,35,Male,Emergency,DR-111,25-02-2026,09:28:00,56,3,53629.44,Private,Transferred,No,5,18-35,31-60 mins
+PAT-1808,54,Male,Emergency,DR-104,02-07-2026,16:36:00,26,2,81258.35,Private,Normal,No,5,36-60,16-30 mins
+PAT-1037,46,Female,General Medicine,DR-102,06-03-2026,15:55:00,50,2,18825.93,Private,Normal,No,3,36-60,31-60 mins
+PAT-1453,57,Other,Emergency,DR-112,05-09-2026,21:56:00,64,0,42002.51,Corporate,Normal,No,3,36-60,60+ mins
+PAT-1652,41,Male,General Medicine,DR-102,01-03-2026,17:32:00,75,1,22143.3,Private,Normal,No,1,36-60,60+ mins
+PAT-1254,38,Male,General Medicine,DR-111,26-06-2026,12:10:00,50,0,79244.25,Corporate,Normal,No,3,36-60,31-60 mins
+PAT-1304,25,Male,Emergency,DR-117,28-09-2026,09:30:00,36,0,78461.73,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1747,63,Female,Cardiology,DR-102,16-07-2026,11:09:00,72,2,43375.32,Self-Pay,Normal,No,2,60+,60+ mins
+PAT-1572,50,Male,General Medicine,DR-101,09-01-2026,07:11:00,36,3,20596.32,Private,Normal,Yes,3,36-60,31-60 mins
+PAT-1624,26,Male,Pediatrics,DR-109,28-10-2026,11:53:00,57,2,42223.45,Government,AMA,No,4,18-35,31-60 mins
+PAT-1733,47,Female,Cardiology,DR-109,14-08-2026,15:02:00,39,2,80201.92,Corporate,AMA,No,5,36-60,31-60 mins
+PAT-1892,68,Male,Emergency,DR-101,31-08-2026,18:37:00,66,2,80582,Government,Normal,No,1,60+,60+ mins
+PAT-1263,35,Female,Cardiology,DR-101,19-02-2026,20:13:00,62,7,88995.15,Government,Home Care,Yes,5,18-35,60+ mins
+PAT-1611,62,Male,Cardiology,DR-106,28-02-2026,10:32:00,64,1,44852.32,Self-Pay,Normal,No,2,60+,60+ mins
+PAT-1298,63,,Cardiology,DR-105,04-03-2026,12:26:00,60,,75706.92,Self-Pay,Normal,No,2,60+,31-60 mins
+PAT-1415,44,Other,Emergency,DR-114,10-04-2026,11:38:00,60,7,76304.64,Private,Home Care,,5,36-60,31-60 mins
+PAT-1151,46,Female,General Medicine,DR-108,23-06-2026,16:39:00,55,5,44756.18,Corporate,AMA,Yes,2,36-60,31-60 mins
+PAT-1789,1,Female,General Medicine,DR-109,12-10-2026,11:19:00,82,1,9555.45,Corporate,Normal,No,3,Under 18,60+ mins
+PAT-1641,32,Other,Neurology,DR-107,14-01-2026,03:06:00,5,5,93939.33,Private,Normal,No,3,18-35,0-15 mins
+PAT-1890,49,Female,Orthopedics,DR-116,22-10-2026,17:39:00,0,3,69028.07,Government,Normal,Yes,2,36-60,0-15 mins
+PAT-1551,23,Female,General Medicine,DR-110,22-04-2026,18:47:00,51,,80361.43,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1887,47,Female,Neurology,DR-104,31-05-2026,13:58:00,48,0,34580.97,Corporate,Home Care,Yes,4,36-60,31-60 mins
+PAT-1489,54,Male,Orthopedics,DR-118,03-03-2026,15:34:00,56,2,79617.45,Corporate,Normal,No,5,36-60,31-60 mins
+PAT-1148,51,Female,Orthopedics,DR-104,21-10-2026,08:05:00,40,3,75418.62,Government,Home Care,No,2,36-60,31-60 mins
+PAT-1147,11,Female,General Medicine,DR-105,03-08-2026,07:46:00,59,12,121027.47,Government,AMA,Yes,3,Under 18,31-60 mins
+PAT-1721,62,Male,Neurology,DR-101,01-11-2026,02:05:00,48,4,49435.31,Government,Normal,No,5,60+,31-60 mins
+PAT-1932,40,Male,Pediatrics,DR-111,08-01-2026,15:51:00,51,3,49814.99,Self-Pay,Normal,No,1,36-60,31-60 mins
+PAT-1740,9,,General Medicine,DR-104,16-02-2026,18:14:00,54,1,21107.87,Government,AMA,No,5,Under 18,31-60 mins
+PAT-1660,61,Male,Emergency,DR-106,07-02-2026,08:36:00,62,2,13792.81,Self-Pay,Normal,,2,60+,60+ mins
+PAT-1349,20,Female,Orthopedics,DR-105,14-01-2026,19:17:00,100,7,53752.89,Corporate,Normal,No,1,18-35,60+ mins
+PAT-1464,35,Male,Cardiology,DR-111,22-10-2026,15:17:00,9,1,57426.58,Government,AMA,No,5,18-35,0-15 mins
+PAT-1326,54,Female,Emergency,DR-111,07-08-2026,12:23:00,67,6,60427.97,Government,Normal,No,3,36-60,60+ mins
+PAT-1187,25,Male,Emergency,DR-108,07-05-2026,12:08:00,71,2,12885.7,Self-Pay,Normal,Yes,3,18-35,60+ mins
+PAT-1124,4,Female,General Medicine,DR-113,12-09-2026,16:11:00,86,7,55960.98,,Normal,No,2,Under 18,60+ mins
+PAT-1854,70,Female,Neurology,DR-104,06-05-2026,22:59:00,19,2,22360.14,Private,Transferred,No,4,60+,16-30 mins
+PAT-1609,,Female,Cardiology,DR-114,09-01-2026,21:50:00,24,3,79203.22,Corporate,Normal,Yes,2,,16-30 mins
+PAT-1144,57,Female,Pediatrics,DR-114,26-07-2026,12:00:00,72,1,37153.97,Self-Pay,Normal,No,1,36-60,60+ mins
+PAT-1959,32,,Emergency,DR-104,21-05-2026,15:13:00,45,1,11232.7,Corporate,Normal,No,1,18-35,31-60 mins
+PAT-1198,51,Male,General Medicine,DR-118,16-06-2026,11:40:00,25,1,56802.52,Government,Normal,No,4,36-60,16-30 mins
+PAT-1610,36,Male,Pediatrics,DR-116,11-01-2026,20:46:00,52,1,40700.57,Government,Normal,No,5,36-60,31-60 mins
+PAT-1280,12,,Pediatrics,DR-111,20-08-2026,17:16:00,72,5,51352.97,Private,Normal,No,3,Under 18,60+ mins
+PAT-1294,17,Female,Emergency,DR-116,29-04-2026,13:27:00,44,1,28365.38,Corporate,Normal,No,1,Under 18,31-60 mins
+PAT-1401,44,Female,General Medicine,DR-105,11-07-2026,13:47:00,54,3,,Government,Normal,No,5,36-60,31-60 mins
+PAT-1123,45,Male,Orthopedics,DR-105,04-03-2026,18:14:00,38,1,58629.85,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1184,50,Female,Cardiology,DR-109,15-10-2026,05:06:00,51,4,87453.81,Private,Normal,,4,36-60,31-60 mins
+PAT-1203,56,Female,Neurology,DR-105,14-08-2026,18:12:00,80,3,75828.64,Private,Normal,No,2,36-60,60+ mins
+PAT-1439,48,Male,Pediatrics,DR-102,25-02-2026,21:59:00,27,10,124821,Self-Pay,Normal,No,1,36-60,16-30 mins
+PAT-1247,70,Female,Cardiology,DR-109,08-01-2026,17:15:00,17,1,24570.95,Government,Transferred,No,4,60+,16-30 mins
+PAT-1416,52,Female,Neurology,DR-109,11-09-2026,17:22:00,80,5,48046.22,Government,Normal,No,1,36-60,60+ mins
+PAT-1933,33,Female,General Medicine,DR-111,12-11-2026,20:14:00,38,,12115.06,Corporate,Home Care,No,5,18-35,31-60 mins
+PAT-1766,61,Male,General Medicine,DR-101,24-08-2026,16:33:00,5,3,44426.81,Government,Normal,Yes,5,60+,0-15 mins
+PAT-1907,64,Female,Neurology,DR-118,18-01-2026,18:25:00,63,7,88016.63,Private,Normal,No,4,60+,60+ mins
+PAT-1836,67,Male,Emergency,DR-104,10-05-2026,17:01:00,72,2,18210.83,Government,Normal,,3,60+,60+ mins
+PAT-1888,74,Male,Pediatrics,DR-103,08-07-2026,19:05:00,87,5,86336.49,Private,Normal,No,2,60+,60+ mins
+PAT-1130,32,Female,Pediatrics,DR-114,27-03-2026,13:24:00,59,1,75205.38,Government,Normal,No,3,18-35,31-60 mins
+PAT-1638,52,Female,Cardiology,DR-103,29-08-2026,11:17:00,75,1,86157.64,Private,Normal,No,2,36-60,60+ mins
+PAT-1403,47,Female,General Medicine,DR-115,03-07-2026,16:14:00,5,1,26478.74,Corporate,Normal,No,5,36-60,0-15 mins
+PAT-1785,29,Female,Orthopedics,DR-112,06-02-2026,19:12:00,92,1,64616.23,Corporate,Normal,No,1,18-35,60+ mins
+PAT-1771,48,Male,Pediatrics,DR-109,22-05-2026,10:36:00,82,2,32526.83,Government,Normal,No,3,36-60,60+ mins
+PAT-1736,33,Male,Emergency,DR-117,17-05-2026,08:56:00,38,4,67118.05,Self-Pay,Normal,Yes,2,18-35,31-60 mins
+PAT-1914,17,Female,Cardiology,DR-111,02-08-2026,05:12:00,65,1,28014.53,Private,AMA,No,1,Under 18,60+ mins
+PAT-1220,39,Male,Emergency,DR-115,17-09-2026,12:32:00,69,6,68869.91,Self-Pay,Normal,Yes,2,36-60,60+ mins
+PAT-1642,63,Female,Pediatrics,DR-113,08-07-2026,10:56:00,79,2,16421.21,Self-Pay,Normal,Yes,3,60+,60+ mins
+PAT-1916,48,Female,General Medicine,DR-111,26-04-2026,12:00:00,63,3,45340.43,Corporate,Home Care,No,2,36-60,60+ mins
+PAT-1753,43,Female,Cardiology,DR-110,27-01-2026,21:41:00,26,0,14644,Private,Normal,No,4,36-60,16-30 mins
+PAT-1807,8,Male,Emergency,DR-116,08-07-2026,12:03:00,73,5,95115.24,Self-Pay,Normal,Yes,3,Under 18,60+ mins
+PAT-1920,56,Male,Emergency,DR-116,01-06-2026,09:17:00,114,1,17444.69,Self-Pay,Transferred,No,3,36-60,60+ mins
+PAT-1625,68,Female,Pediatrics,DR-118,07-02-2026,22:35:00,52,3,76625.04,,Normal,No,5,60+,31-60 mins
+PAT-1875,57,Male,Orthopedics,DR-110,02-05-2026,05:54:00,33,2,48993.12,Corporate,Normal,No,2,36-60,31-60 mins
+PAT-1761,22,Male,Cardiology,DR-112,14-10-2026,18:36:00,84,4,102232.84,Government,Home Care,No,2,18-35,60+ mins
+PAT-1387,34,Female,Cardiology,DR-114,21-08-2026,18:58:00,42,12,74480.79,Self-Pay,Normal,No,4,18-35,31-60 mins
+PAT-1973,0,Male,General Medicine,DR-101,18-02-2026,15:52:00,9,9,101416.81,Government,Normal,No,3,Under 18,0-15 mins
+PAT-1510,36,Female,Pediatrics,DR-105,15-06-2026,11:39:00,47,0,70895.96,Government,Normal,No,1,36-60,31-60 mins
+PAT-1268,20,Female,Emergency,DR-117,10-09-2026,09:42:00,56,2,55793.58,Private,Normal,Yes,3,18-35,31-60 mins
+PAT-1820,36,Other,Cardiology,DR-115,15-06-2026,09:34:00,92,4,44517.69,Private,Home Care,No,1,36-60,60+ mins
+PAT-1442,68,Male,Cardiology,DR-112,04-10-2026,15:22:00,29,8,46950.74,Government,Normal,No,4,60+,16-30 mins
+PAT-1497,69,Female,Cardiology,DR-110,18-02-2026,12:40:00,52,1,22165.22,Government,Normal,No,3,60+,31-60 mins
+PAT-1113,45,Male,General Medicine,DR-115,22-04-2026,07:48:00,37,2,39853.23,Government,Normal,No,1,36-60,31-60 mins
+PAT-1692,15,Female,Neurology,DR-113,20-02-2026,12:03:00,28,2,79881.52,Corporate,Normal,No,1,Under 18,16-30 mins
+PAT-1233,42,Female,Cardiology,DR-104,27-01-2026,11:19:00,47,6,105525.35,Corporate,Normal,Yes,4,36-60,31-60 mins
+PAT-1870,14,Female,Emergency,DR-108,16-04-2026,21:15:00,51,2,78100.56,Self-Pay,Home Care,No,3,Under 18,31-60 mins
+PAT-1608,39,Male,Orthopedics,DR-108,11-06-2026,09:16:00,39,6,31732.32,Self-Pay,Normal,Yes,4,36-60,31-60 mins
+PAT-1672,92,,Cardiology,DR-115,30-05-2026,08:00:00,26,1,88229.96,Self-Pay,Home Care,Yes,2,60+,16-30 mins
+PAT-1374,25,Male,Orthopedics,DR-107,09-04-2026,20:04:00,25,5,49173.28,Government,Normal,No,3,18-35,16-30 mins
+PAT-1634,54,Female,Pediatrics,DR-111,15-02-2026,13:33:00,51,3,25265.68,Self-Pay,Home Care,No,2,36-60,31-60 mins
+PAT-1843,40,Male,General Medicine,DR-110,01-04-2026,22:26:00,33,6,53537.12,Private,Normal,No,2,36-60,31-60 mins
+PAT-1234,63,Female,Cardiology,DR-114,09-11-2026,18:21:00,13,9,90778.77,Government,Normal,No,2,60+,0-15 mins
+PAT-1786,46,Male,Cardiology,DR-112,05-10-2026,18:08:00, ,1,83441.78,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1677,73,Male,Pediatrics,DR-115,02-01-2026,08:04:00,30,6,84171.16,Corporate,Normal,No,5,60+,16-30 mins
+PAT-1318,56,Female,Pediatrics,DR-110,15-07-2026,15:26:00,54,3,70086.96,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1649,33,Male,Orthopedics,DR-110,15-10-2026,17:33:00,54,1,61322.37,Government,Normal,No,3,18-35,31-60 mins
+PAT-1411,50,Female,Orthopedics,DR-112,03-10-2026,20:55:00,53,1,9596.86,Self-Pay,Normal,No,2,36-60,31-60 mins
+PAT-1899,61,Male,Orthopedics,DR-112,21-04-2026,02:05:00,41,6,47106.21,Private,Transferred,Yes,1,60+,31-60 mins
+PAT-1710,92,Female,Emergency,DR-102,17-01-2026,11:19:00,50,7,72013.21,Government,Normal,No,4,60+,31-60 mins
+PAT-1359,36,Male,Emergency,DR-101,12-10-2026,10:02:00,31,3,28461.06,Private,Normal,Yes,1,36-60,31-60 mins
+PAT-1259,35,Female,Neurology,DR-112,25-10-2026,12:16:00,93,1,63969.47,Private,Normal,No,2,18-35,60+ mins
+PAT-1745,19,Male,Neurology,DR-112,23-07-2026,07:34:00,20,6,85596.21,Private,Transferred,Yes,4,18-35,16-30 mins
+PAT-1628,41,Male,Emergency,DR-114,20-03-2026,18:10:00,62,,37273.73,Corporate,Normal,Yes,4,36-60,60+ mins
+PAT-1633,24,Female,Emergency,DR-110,14-05-2026,14:09:00,35,5,63810.99,Private,AMA,No,,18-35,31-60 mins
+PAT-1283,58,Female,Cardiology,DR-112,07-11-2026,21:38:00,72,2,10947.64,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1377,46,Male,Cardiology,DR-102,08-05-2026,09:07:00, ,1,87180.26,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1385,75,Male,General Medicine,DR-112,13-03-2026,08:54:00,59,5,59159.93,Government,Normal,No,1,60+,31-60 mins
+PAT-1225,10,Female,Pediatrics,DR-113,03-02-2026,18:37:00,81,2,39073.77,Government,Normal,No,2,Under 18,60+ mins
+PAT-1954,64,Male,Cardiology,DR-111,14-10-2026,16:19:00,15,1,24935.18,Private,Home Care,No,3,60+,0-15 mins
+PAT-1815,42,Female,General Medicine,DR-111,23-10-2026,18:47:00,71,5,96349.94,Government,Normal,No,2,36-60,60+ mins
+PAT-1473,47,Female,Cardiology,DR-106,03-07-2026,12:11:00,53,2,60063.49,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1348,63,Female,General Medicine,DR-113,05-11-2026,21:17:00,31,1,34142,Self-Pay,Normal,Yes,4,60+,31-60 mins
+PAT-1506,47,Female,Orthopedics,DR-104,17-02-2026,13:37:00,65,0,11549.92,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1640,59,Male,Cardiology,DR-107,10-09-2026,11:20:00,103,2,44455.02,Private,Transferred,Yes,2,36-60,60+ mins
+PAT-1529,52,Male,Cardiology,DR-106,01-01-2026,13:00:00,65,3,81803.19,Self-Pay,Home Care,No,2,36-60,60+ mins
+PAT-1929,67,Female,Neurology,DR-110,02-09-2026,18:00:00,43,2,30376.36,Self-Pay,Normal,No,3,60+,31-60 mins
+PAT-1906,17,Male,Pediatrics,DR-105,01-06-2026,10:45:00,55,7,48251.4,,Home Care,No,1,Under 18,31-60 mins
+PAT-1620,7,Male,Cardiology,DR-101,31-07-2026,09:09:00,57,1,16290.89,Corporate,Normal,No,2,Under 18,31-60 mins
+PAT-1856,37,Female,Cardiology,DR-113,01-09-2026,17:45:00,52,2,34781.94,Government,Transferred,No,5,36-60,31-60 mins
+PAT-1804,30,Male,Pediatrics,DR-114,02-09-2026,20:49:00,41,2,25596.8,Self-Pay,Home Care,No,1,18-35,31-60 mins
+PAT-1646,,Female,General Medicine,DR-117,11-03-2026,09:41:00,57,3,19458.93,Corporate,Normal,No,5,,31-60 mins
+PAT-1847,55,Female,Orthopedics,DR-115,08-05-2026,16:14:00,25,0,25506.27,Government,Normal,No,4,36-60,16-30 mins
+PAT-1557,83,Male,Neurology,DR-115,05-11-2026,20:46:00,62,1,70915.67,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1958,66,Female,Orthopedics,DR-105,07-03-2026,16:14:00,44,5,27308.09,Government,Home Care,No,5,60+,31-60 mins
+PAT-1578,66,Male,Cardiology,DR-113,06-01-2026,13:00:00,82,1,54895.33,Government,Normal,No,2,60+,60+ mins
+PAT-1796,44,Female,Cardiology,DR-115,29-07-2026,20:44:00,12,5,58986.44,Government,Normal,No,1,36-60,0-15 mins
+PAT-1086,37,Female,Orthopedics,DR-101,12-01-2026,12:46:00,56,1,74750.6,Self-Pay,Normal,Yes,4,36-60,31-60 mins
+PAT-1243,46,Female,General Medicine,DR-117,19-08-2026,20:39:00,34,1,65886.1,Private,AMA,Yes,2,36-60,31-60 mins
+PAT-1699,1,Male,Neurology,DR-117,27-04-2026,19:08:00,49,0,83958.18,Private,Normal,No,1,Under 18,31-60 mins
+PAT-1160,37,Male,Neurology,DR-103,12-06-2026,21:33:00,28,1,40730.26,Private,Transferred,Yes,2,36-60,16-30 mins
+PAT-1525,59,Female,Cardiology,DR-104,17-09-2026,13:06:00,56,1,66128.87,Government,Normal,No,4,36-60,31-60 mins
+PAT-1036,71,Male,Pediatrics,DR-116,18-03-2026,12:21:00,49,7,71021.28,Government,Normal,No,4,60+,31-60 mins
+PAT-1541,50,Female,Neurology,DR-114,02-08-2026,12:24:00,71,2,66058.68,Government,Normal,No,2,36-60,60+ mins
+PAT-1171,35,Female,Orthopedics,DR-114,19-06-2026,12:30:00,40,1,60046.15,Government,Normal,No,2,18-35,31-60 mins
+PAT-1655,42,Female,Cardiology,DR-113,25-02-2026,20:29:00, ,1,12562.65,Corporate,Normal,No,4,36-60,60+ mins
+PAT-1891,30,Male,General Medicine,DR-111,12-01-2026,15:36:00,10,8,95488.19,Corporate,Normal,Yes,,18-35,0-15 mins
+PAT-1858,22,Female,Emergency,DR-115,24-03-2026,11:09:00,64,0,71855.08,Self-Pay,Normal,,,18-35,60+ mins
+PAT-1848,26,Female,Orthopedics,DR-112,09-06-2026,17:05:00,69,7,105076.35,Corporate,Normal,No,2,18-35,60+ mins
+PAT-1945,,Male,Cardiology,DR-115,16-11-2026,14:09:00,43,8,94222.36,Private,AMA,No,5,,31-60 mins
+PAT-1734,28,Female,Pediatrics,DR-110,15-11-2026,10:46:00,0,8,47396.21,Government,Transferred,No,5,18-35,0-15 mins
+PAT-1096,53,Male,Orthopedics,DR-111,16-01-2026,17:28:00,84,4,98085.43,Corporate,Normal,Yes,2,36-60,60+ mins
+PAT-1564,64,Male,Neurology,DR-107,13-04-2026,17:19:00,69,1,80035.45,Self-Pay,Normal,No,,60+,60+ mins
+PAT-1241,40,Female,Emergency,DR-103,24-02-2026,15:39:00,15,1,41588.66,Corporate,Home Care,No,2,36-60,0-15 mins
+PAT-1743,39,Female,General Medicine,DR-109,23-05-2026,10:13:00,77,6,100331.23,Private,Home Care,No,3,36-60,60+ mins
+PAT-1575,55,Female,Pediatrics,DR-102,10-05-2026,16:31:00,34,4,22824.68,Corporate,Normal,No,,36-60,31-60 mins
+PAT-1691,59,Female,General Medicine,DR-111,30-03-2026,15:32:00,28,3,68989.77,Corporate,Normal,No,1,36-60,16-30 mins
+PAT-1461,56,Female,Emergency,DR-102,06-08-2026,15:33:00,18,1,39350.37,Corporate,Normal,No,5,36-60,16-30 mins
+PAT-1554,49,Male,Orthopedics,DR-113,30-08-2026,10:01:00,85,2,79786.48,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1889,30,Male,Emergency,DR-114,18-01-2026,04:45:00,35,2,45971.28,,Normal,Yes,4,18-35,31-60 mins
+PAT-1207,52,Female,Pediatrics,DR-114,16-03-2026,14:10:00,47,1,85208.23,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1393,36,Male,Orthopedics,DR-117,16-11-2026,11:43:00,61,12,,Private,Normal,No,,36-60,60+ mins
+PAT-1795,54,Male,Pediatrics,DR-103,28-09-2026,16:48:00,35,5,57906.06,Corporate,Normal,No,,36-60,31-60 mins
+PAT-1398,62,Female,Cardiology,DR-107,23-10-2026,11:23:00, ,3,87457.81,Corporate,Normal,Yes,1,60+,60+ mins
+PAT-1767,45,Female,Cardiology,DR-103,30-06-2026,17:31:00,50,11,74612.82,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1849,36,Female,Neurology,DR-104,01-11-2026,18:39:00,39,2,17195.19,Private,Normal,No,2,36-60,31-60 mins
+PAT-1218,24,Female,Pediatrics,DR-116,31-08-2026,16:30:00,20,5,96246.23,Corporate,Normal,No,3,18-35,16-30 mins
+PAT-1005,50,Male,Cardiology,DR-109,11-10-2026,01:46:00,5,2,73198.3,Self-Pay,Normal,No,2,36-60,0-15 mins
+PAT-1769,60,Female,Orthopedics,DR-112,12-03-2026,11:20:00,67,3,64562.63,Government,Normal,No,2,36-60,60+ mins
+PAT-1643,78,Female,Cardiology,DR-105,07-02-2026,10:21:00,78,3,92970.45,Self-Pay,Normal,No,2,60+,60+ mins
+PAT-1930,52,Female,Cardiology,DR-109,10-01-2026,19:30:00,49,7,46944.87,Government,Transferred,No,1,36-60,31-60 mins
+PAT-1613,78,Female,Orthopedics,DR-108,11-09-2026,12:20:00,49,4,23004.05,Private,Normal,Yes,4,60+,31-60 mins
+PAT-1739,53,Female,Emergency,DR-106,14-02-2026,17:49:00,45,2,,Government,AMA,No,2,36-60,31-60 mins
+PAT-1547,66,Male,Cardiology,DR-115,11-02-2026,03:55:00,65,2,71842.55,Corporate,Normal,No,3,60+,60+ mins
+PAT-1726,46,Female,Emergency,DR-101,09-11-2026,12:51:00,65,2,17695.5,Private,Normal,No,5,36-60,60+ mins
+PAT-1684,42,Female,General Medicine,DR-109,08-02-2026,17:01:00,62,2,14993.59,Government,Normal,Yes,1,36-60,60+ mins
+PAT-1099,1,Male,Orthopedics,DR-105,03-06-2026,20:12:00,16,0,28148,Corporate,AMA,No,4,Under 18,16-30 mins
+PAT-1805,60,Female,Neurology,DR-114,17-06-2026,18:52:00,51,16,74009.9,Government,Normal,No,5,36-60,31-60 mins
+PAT-1728,42,Male,Cardiology,DR-116,14-04-2026,18:05:00,56,1,70582.75,Self-Pay,Normal,Yes,2,36-60,31-60 mins
+PAT-1574,23,Female,General Medicine,DR-104,21-08-2026,10:38:00,65,3,40869.43,Corporate,Normal,No,1,18-35,60+ mins
+PAT-1407,68,Female,Neurology,DR-103,19-08-2026,04:32:00,16,1,,Self-Pay,Normal,No,3,60+,16-30 mins
+PAT-1503,89,Male,General Medicine,DR-118,27-02-2026,17:54:00,44,4,58615.31,Government,Normal,No,2,60+,31-60 mins
+PAT-1048,36,Male,Orthopedics,DR-111,07-08-2026,09:09:00,71,1,13127.92,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1033,35,Female,Neurology,DR-116,16-02-2026,11:20:00,64,8,65038.61,Self-Pay,Normal,No,3,18-35,60+ mins
+PAT-1780,53,Female,Emergency,DR-109,07-10-2026,17:06:00,80,1,59111.2,Self-Pay,Normal,Yes,2,36-60,60+ mins
+PAT-1840,67,Female,Pediatrics,DR-105,18-01-2026,13:04:00,71,3,90553.68,Self-Pay,Normal,Yes,,60+,60+ mins
+PAT-1201,32,Male,Emergency,DR-111,04-10-2026,10:44:00,55,2,71586.81,Corporate,Normal,No,4,18-35,31-60 mins
+PAT-1135,59,Female,Orthopedics,DR-104,01-08-2026,14:37:00,47,1,83231.5,Private,Transferred,Yes,4,36-60,31-60 mins
+PAT-1028,17,Female,Neurology,DR-111,03-03-2026,21:44:00,53,3,55430.58,Self-Pay,AMA,No,1,Under 18,31-60 mins
+PAT-1881,20,Female,General Medicine,DR-106,10-03-2026,18:05:00,67,5,55923.85,Private,Normal,No,2,18-35,60+ mins
+PAT-1231,26,Female,General Medicine,DR-110,29-05-2026,16:38:00,32,14,69628.38,Government,Normal,Yes,1,18-35,31-60 mins
+PAT-1490,55,Female,Orthopedics,DR-106,07-07-2026,10:58:00,96,2,38057.14,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1773,49,Male,Neurology,DR-114,05-06-2026,06:46:00,39,5,92717.2,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1379,40,Female,Orthopedics,DR-106,25-05-2026,08:11:00,5,7,48685.31,Corporate,Transferred,No,2,36-60,0-15 mins
+PAT-1289,54,Female,General Medicine,DR-103,21-01-2026,21:43:00,38,1,18948.32,Private,Normal,Yes,2,36-60,31-60 mins
+PAT-1419,,Female,Orthopedics,DR-112,16-04-2026,09:24:00,79,6,85179.93,Corporate,Transferred,No,3,,60+ mins
+PAT-1675,33,Female,Cardiology,DR-107,17-10-2026,21:53:00,66,4,33907.41,Government,Transferred,No,1,18-35,60+ mins
+PAT-1392,,Male,General Medicine,DR-106,01-06-2026,10:23:00,32,2,69839.7,Corporate,Normal,No,5,,31-60 mins
+PAT-1593,83,Male,Cardiology,DR-117,13-09-2026,04:04:00,54,0,51967.05,Corporate,Normal,No,2,60+,31-60 mins
+PAT-1499,42,Male,Emergency,DR-102,29-07-2026,18:29:00,85,,64812.3,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1139,89,Female,General Medicine,DR-107,18-05-2026,13:55:00,41,3,15742.98,Government,Normal,No,3,60+,31-60 mins
+PAT-1063,22,Male,General Medicine,DR-105,23-01-2026,10:41:00,66,4,77565,Government,Normal,No,1,18-35,60+ mins
+PAT-1472,38,Male,Neurology,DR-118,18-05-2026,17:16:00,63,0,44671.99,Corporate,Normal,Yes,1,36-60,60+ mins
+PAT-1648,43,Male,Emergency,DR-106,08-04-2026,18:51:00,51,2,,Corporate,Home Care,No,4,36-60,31-60 mins
+PAT-1129,17,Female,Pediatrics,DR-102,04-04-2026,20:39:00,29,6,106713.43,Private,Home Care,No,3,Under 18,16-30 mins
+PAT-1790,41,Male,General Medicine,DR-104,09-11-2026,20:51:00,12,1,21282.31,Private,Normal,No,1,36-60,0-15 mins
+PAT-1521,41,Male,General Medicine,DR-111,25-07-2026,17:11:00,50,7,84469.63,Government,Normal,No,3,36-60,31-60 mins
+PAT-1839,34,Female,General Medicine,DR-110,25-10-2026,10:25:00,35,0,6389.78,Private,Normal,No,2,18-35,31-60 mins
+PAT-1963,39,Female,Pediatrics,DR-103,09-06-2026,07:05:00,48,0,46160.87,Private,Normal,No,,36-60,31-60 mins
+PAT-1065,65,Female,Cardiology,DR-118,31-05-2026,06:42:00,42,4,79424.85,Corporate,Normal,No,4,60+,31-60 mins
+PAT-1813,78,Female,Neurology,DR-115,03-10-2026,19:54:00,56,2,21994.53,Government,Transferred,No,3,60+,31-60 mins
+PAT-1015,60,Female,Neurology,DR-101,02-04-2026,10:59:00,58,1,67377.3,Government,Normal,Yes,4,36-60,31-60 mins
+PAT-1157,87,Male,Orthopedics,DR-101,25-09-2026,11:03:00,86,7,95640.45,Self-Pay,Normal,No,1,60+,60+ mins
+PAT-1041,7,Female,Pediatrics,DR-104,21-01-2026,12:37:00,54,2,86453.92,Corporate,Normal,Yes,3,Under 18,31-60 mins
+PAT-1493,34,Male,Neurology,DR-104,11-04-2026,12:58:00,8,,68312.42,Government,Normal,No,5,18-35,0-15 mins
+PAT-1380,64,Female,General Medicine,DR-102,09-03-2026,07:09:00,50,2,76665.44,Private,AMA,Yes,4,60+,31-60 mins
+PAT-1188,73,Male,Orthopedics,DR-118,08-06-2026,12:14:00,31,3,36693.89,Private,Normal,Yes,1,60+,31-60 mins
+PAT-1764,11,Female,Neurology,DR-103,23-10-2026,15:13:00,37,6,69970.37,Private,Normal,No,2,Under 18,31-60 mins
+PAT-1217,49,Male,Neurology,DR-114,24-01-2026,14:40:00,39,1,63616.42,Private,Normal,No,3,36-60,31-60 mins
+PAT-1792,0,Female,General Medicine,DR-107,06-10-2026,19:00:00,60,1,73602.69,Government,Normal,No,5,Under 18,31-60 mins
+PAT-1053,30,Female,Neurology,DR-103,22-07-2026,17:14:00,49,0,11021.22,Self-Pay,Home Care,No,2,18-35,31-60 mins
+PAT-1879,37,Male,Cardiology,DR-115,30-03-2026,08:48:00,6,5,25061.48,Government,Normal,No,2,36-60,0-15 mins
+PAT-1338,38,Male,Emergency,DR-116,22-02-2026,17:59:00,58,3,95079.4,Corporate,Home Care,Yes,3,36-60,31-60 mins
+PAT-1749,74,Female,General Medicine,DR-104,15-11-2026,08:15:00,71,1,65386.52,Corporate,Normal,No,2,60+,60+ mins
+PAT-1720,56,Female,Emergency,DR-113,01-10-2026,14:25:00,47,1,50084.2,Private,Home Care,,1,36-60,31-60 mins
+PAT-1725,30,Female,Orthopedics,DR-103,06-09-2026,20:52:00,49,6,50361.77,Private,Normal,Yes,1,18-35,31-60 mins
+PAT-1296,40,Female,General Medicine,DR-101,03-07-2026,11:10:00,57,2,52540.49,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1702,45,Male,Orthopedics,DR-104,26-04-2026,15:58:00,24,0,36752.46,Government,Normal,No,5,36-60,16-30 mins
+PAT-1252,31,Male,Pediatrics,DR-118,09-03-2026,11:47:00,41,4,24756.28,Government,Normal,No,3,18-35,31-60 mins
+PAT-1727,46,Male,Emergency,DR-109,14-02-2026,14:19:00,20,6,52968.47,Government,Normal,No,4,36-60,16-30 mins
+PAT-1462,27,Female,Cardiology,DR-109,30-08-2026,20:59:00,56,2,87974.78,,Normal,Yes,1,18-35,31-60 mins
+PAT-1456,33,Male,Emergency,DR-107,22-03-2026,11:45:00,67,3,91039.59,Government,Normal,No,1,18-35,60+ mins
+PAT-1097,15,Female,Neurology,DR-109,22-02-2026,08:28:00,46,2,19124.96,Private,AMA,No,4,Under 18,31-60 mins
+PAT-1816,38,Male,Cardiology,DR-115,07-01-2026,16:12:00,5,1,68301.76,Government,Normal,Yes,4,36-60,0-15 mins
+PAT-1863,9,Male,General Medicine,DR-101,04-05-2026,13:09:00,18,2,82336.17,Government,Normal,Yes,2,Under 18,16-30 mins
+PAT-1270,86,Female,Orthopedics,DR-101,17-11-2026,07:22:00,47,6,48893.11,Self-Pay,Transferred,No,,60+,31-60 mins
+PAT-1202,33,Male,Cardiology,DR-114,08-03-2026,12:12:00,68,4,35874.29,Government,Normal,No,2,18-35,60+ mins
+PAT-1162,63,Female,Orthopedics,DR-118,01-10-2026,06:42:00,32,2,67731.33,Government,Normal,No,1,60+,31-60 mins
+PAT-1556,68,Male,Neurology,DR-111,01-09-2026,14:36:00,29,2,,Government,Normal,No,4,60+,16-30 mins
+PAT-1730,63,Female,Orthopedics,DR-105,04-10-2026,10:28:00,43,9,100841.44,Corporate,Normal,,5,60+,31-60 mins
+PAT-1402,43,Female,Emergency,DR-104,06-03-2026,15:50:00,16,9,118541.56,Government,Normal,No,5,36-60,16-30 mins
+PAT-1703,51,Female,Orthopedics,DR-102,26-02-2026,08:38:00,63,3,72402.29,Self-Pay,Transferred,No,1,36-60,60+ mins
+PAT-1477,67,Female,Emergency,DR-103,23-06-2026,08:09:00,43,1,74576.46,Corporate,Normal,Yes,1,60+,31-60 mins
+PAT-1822,48,Male,General Medicine,DR-112,27-02-2026,09:53:00,93,2,85045.18,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1772,65,Male,General Medicine,DR-109,21-02-2026,07:00:00,10,12,60610.53,Corporate,Normal,No,4,60+,0-15 mins
+PAT-1106,33,Other,Emergency,DR-116,01-08-2026,12:10:00,93,0,25889.51,Self-Pay,Normal,No,3,18-35,60+ mins
+PAT-1566,53,Male,General Medicine,DR-112,08-02-2026,16:19:00,57,1,31221.18,Government,Normal,No,4,36-60,31-60 mins
+PAT-1390,1,Female,Cardiology,DR-104,15-09-2026,08:37:00,39,3,18123.59,Corporate,Normal,Yes,2,Under 18,31-60 mins
+PAT-1002,23,Female,Cardiology,DR-109,23-01-2026,13:59:00,40,1,75255.29,Self-Pay,Normal,No,1,18-35,31-60 mins
+PAT-1938,71,Male,Pediatrics,DR-107,14-04-2026,19:27:00, ,1,74518.62,Private,Home Care,No,3,60+,60+ mins
+PAT-1599,87,Female,Cardiology,DR-108,12-01-2026,09:32:00,35,1,88774.63,Self-Pay,Normal,No,2,60+,31-60 mins
+PAT-1562,23,Other,Emergency,DR-105,12-03-2026,10:48:00,54,1,48605.62,Private,Normal,Yes,1,18-35,31-60 mins
+PAT-1081,56,Male,Pediatrics,DR-101,02-06-2026,07:21:00,124,6,73865.59,Government,Normal,No,3,36-60,60+ mins
+PAT-1206,55,Female,Emergency,DR-101,12-10-2026,09:21:00,83,6,35830.88,Government,Normal,No,2,36-60,60+ mins
+PAT-1035,31,Female,Pediatrics,DR-115,02-03-2026,08:59:00,49,1,28830.98,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1776,32,Female,Cardiology,DR-109,15-07-2026,21:09:00,34,11,,Corporate,Normal,No,3,18-35,31-60 mins
+PAT-1509,70,Male,Neurology,DR-102,15-03-2026,05:24:00,23,4,33673.31,Self-Pay,Normal,No,4,60+,16-30 mins
+PAT-1428,92,Female,Emergency,DR-103,05-09-2026,12:42:00,68,5,66332.85,Self-Pay,Normal,No,,60+,60+ mins
+PAT-1455,46,Female,Orthopedics,DR-111,24-01-2026,11:36:00,61,1,71092.59,Self-Pay,Normal,Yes,1,36-60,60+ mins
+PAT-1367,73,Female,Pediatrics,DR-101,19-10-2026,20:59:00,51,1,74948.24,Corporate,AMA,No,3,60+,31-60 mins
+PAT-1092,37,Female,Orthopedics,DR-103,25-01-2026,11:53:00,24,1,18610.98,Corporate,Normal,No,,36-60,16-30 mins
+PAT-1340,53,Female,Orthopedics,DR-102,24-09-2026,11:52:00,45,1,76719.06,Government,Normal,No,2,36-60,31-60 mins
+PAT-1898,32,Female,General Medicine,DR-106,04-08-2026,19:16:00,46,1,73056.23,Government,Normal,No,1,18-35,31-60 mins
+PAT-1565,26,Female,Orthopedics,DR-106,09-09-2026,15:50:00,40,5,75466.92,Private,AMA,No,4,18-35,31-60 mins
+PAT-1346,41,Male,Cardiology,DR-110,04-01-2026,18:00:00,34,10,81389.61,Self-Pay,Normal,,2,36-60,31-60 mins
+PAT-1777,46,Female,Cardiology,DR-109,05-08-2026,08:48:00,39,11,128010.51,Government,Home Care,Yes,1,36-60,31-60 mins
+PAT-1242,46,Male,Emergency,DR-106,13-08-2026,14:08:00,37,3,66138.87,Private,Normal,Yes,5,36-60,31-60 mins
+PAT-1014,92,Male,Orthopedics,DR-105,07-10-2026,11:35:00,96,1,31739.57,Private,Normal,No,2,60+,60+ mins
+PAT-1316,29,Male,Emergency,DR-111,11-02-2026,18:47:00,57,7,112974.27,Government,Normal,No,4,18-35,31-60 mins
+PAT-1601,44,Female,Neurology,DR-113,09-08-2026,10:39:00,83,14,114431.51,Private,Normal,No,1,36-60,60+ mins
+PAT-1388,52,Male,Emergency,DR-115,02-09-2026,15:52:00,29,3,46018.42,Self-Pay,Normal,Yes,3,36-60,16-30 mins
+PAT-1274,39,Female,Orthopedics,DR-107,31-07-2026,10:10:00,78,3,48889.81,,AMA,No,2,36-60,60+ mins
+PAT-1167,19,Female,Cardiology,DR-115,03-07-2026,12:06:00,67,1,76289.72,Government,Normal,No,3,18-35,60+ mins
+PAT-1841,45,Male,Cardiology,DR-104,09-10-2026,11:04:00,67,2,91875.16,Private,Transferred,No,1,36-60,60+ mins
+PAT-1576,29,Male,General Medicine,DR-116,28-04-2026,18:58:00,49,1,,Private,Normal,Yes,3,18-35,31-60 mins
+PAT-1647,46,Male,General Medicine,DR-113,03-11-2026,15:40:00,65,4,92109.93,Corporate,Normal,No,5,36-60,60+ mins
+PAT-1819,1,Female,Emergency,DR-105,18-09-2026,12:11:00,58,6,63722.32,Corporate,Normal,No,4,Under 18,31-60 mins
+PAT-1485,41,Female,Neurology,DR-118,09-09-2026,11:34:00,101,1,76947.29,Government,Normal,No,3,36-60,60+ mins
+PAT-1859,37,Female,Cardiology,DR-116,30-09-2026,17:30:00,59,2,18658.17,Government,Normal,No,3,36-60,31-60 mins
+PAT-1505,46,Male,Cardiology,DR-111,11-06-2026,16:12:00,21,1,28635.01,Government,Normal,No,,36-60,16-30 mins
+PAT-1832,55,Female,General Medicine,DR-111,02-10-2026,18:10:00,44,3,48784.39,Self-Pay,AMA,No,4,36-60,31-60 mins
+PAT-1244,43,Male,Pediatrics,DR-109,28-01-2026,17:43:00,57,1,19339.93,Private,Normal,No,,36-60,31-60 mins
+PAT-1567,43,Male,Pediatrics,DR-116,02-02-2026,08:04:00,31,1,9102.96,Corporate,Home Care,Yes,3,36-60,31-60 mins
+PAT-1876,38,Female,General Medicine,DR-118,26-02-2026,17:00:00,62,4,60635.29,Corporate,Normal,Yes,5,36-60,60+ mins
+PAT-1563,45,Female,Orthopedics,DR-106,23-07-2026,13:58:00,66,2,41754.1,Government,Normal,No,,36-60,60+ mins
+PAT-1687,36,Female,General Medicine,DR-109,16-02-2026,11:02:00,54,3,82830.07,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1190,36,Female,Pediatrics,DR-116,07-04-2026,08:34:00, ,0,38107.79,Private,Normal,Yes,4,36-60,60+ mins
+PAT-1783,41,Female,Pediatrics,DR-109,01-07-2026,10:56:00,63,3,23518.98,Corporate,Normal,No,1,36-60,60+ mins
+PAT-1700,51,Female,Emergency,DR-107,28-07-2026,09:46:00,71,,21579.46,Self-Pay,Normal,No,2,36-60,60+ mins
+PAT-1476,25,Female,Emergency,DR-111,25-05-2026,17:27:00,98,12,84463.41,Private,Normal,No,1,18-35,60+ mins
+PAT-1682,26,Male,Pediatrics,DR-117,23-02-2026,17:11:00,67,1,71951.39,Government,AMA,No,3,18-35,60+ mins
+PAT-1511,69,Male,Neurology,DR-117,22-09-2026,19:48:00,67,1,37293.35,Private,AMA,No,1,60+,60+ mins
+PAT-1059,51,Male,Cardiology,DR-118,03-05-2026,18:30:00,61,4,76138.62,Corporate,Normal,No,2,36-60,60+ mins
+PAT-1475,42,Female,Orthopedics,DR-108,15-04-2026,17:09:00,41,1,37250.53,Self-Pay,Normal,No,4,36-60,31-60 mins
+PAT-1561,56,Male,General Medicine,DR-103,10-09-2026,06:26:00,25,2,23441.16,Government,Normal,No,1,36-60,16-30 mins
+PAT-1857,,Female,General Medicine,DR-116,16-09-2026,14:27:00,44,0,47576.1,Private,Normal,Yes,1,,31-60 mins
+PAT-1748,44,Male,General Medicine,DR-113,27-03-2026,08:10:00,70,2,,Self-Pay,Normal,No,3,36-60,60+ mins
+PAT-1253,35,Female,Neurology,DR-110,29-03-2026,09:23:00,63,4,48985.59,Government,Normal,No,2,18-35,60+ mins
+PAT-1022,,Female,Cardiology,DR-118,05-11-2026,13:17:00,54,1,34066.82,Corporate,AMA,Yes,5,,31-60 mins
+PAT-1314,52,Male,Neurology,DR-113,26-02-2026,14:31:00,28,1,67691.04,Government,Normal,No,2,36-60,16-30 mins
+PAT-1460,47,Female,Pediatrics,DR-101,18-05-2026,17:50:00,42,11,131116.19,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1161,67,Female,Orthopedics,DR-115,04-05-2026,15:39:00,5,2,84452.62,Private,Normal,Yes,5,60+,0-15 mins
+PAT-1277,27,Male,General Medicine,DR-105,05-07-2026,11:19:00,0,4,81244.05,Private,AMA,Yes,3,18-35,0-15 mins
+PAT-1956,0,Male,General Medicine,DR-110,20-02-2026,17:53:00,44,4,24390.9,Government,AMA,No,2,Under 18,31-60 mins
+PAT-1192,1,Male,Pediatrics,DR-110,12-04-2026,05:42:00,47,0,28596.88,Self-Pay,Normal,No,4,Under 18,31-60 mins
+PAT-1386,54,Female,Emergency,DR-112,14-03-2026,06:36:00,22,8,101412.38,Government,Normal,No,4,36-60,16-30 mins
+PAT-1806,19,Male,Orthopedics,DR-108,15-03-2026,12:10:00,46,5,77651.93,Self-Pay,Normal,No,5,18-35,31-60 mins
+PAT-1414,30,Other,Pediatrics,DR-104,17-03-2026,07:07:00,40,4,35116.99,Corporate,Normal,Yes,2,18-35,31-60 mins
+PAT-1492,70,Female,Neurology,DR-117,27-07-2026,19:22:00,49,5,65841.46,Corporate,Normal,No,,60+,31-60 mins
+PAT-1344,58,Female,Pediatrics,DR-112,18-09-2026,15:23:00,52,1,83364.32,Government,Transferred,No,2,36-60,31-60 mins
+PAT-1770,41,Male,Orthopedics,DR-111,10-11-2026,20:26:00,38,1,87193.28,Self-Pay,Normal,No,3,36-60,31-60 mins
+PAT-1309,49,Male,General Medicine,DR-108,10-09-2026,13:07:00,43,3,61185.61,Private,Normal,No,5,36-60,31-60 mins
+PAT-1662,48,Male,General Medicine,DR-106,14-01-2026,12:24:00,43,4,,Corporate,Normal,Yes,2,36-60,31-60 mins
+PAT-1131,52,Male,Neurology,DR-103,23-06-2026,15:30:00,61,2,61211.02,Private,Normal,No,3,36-60,60+ mins
+PAT-1664,28,Male,Orthopedics,DR-109,09-05-2026,13:29:00,29,2,39977.16,Self-Pay,Normal,No,2,18-35,31-60 mins
+PAT-1872,41,Male,Neurology,DR-115,20-06-2026,11:58:00,59,3,26180.42,Government,Normal,No,5,36-60,31-60 mins
+PAT-1100,6,Male,Orthopedics,DR-107,13-08-2026,18:04:00,31,4,53663.32,Self-Pay,Normal,No,5,Under 18,60+ mins
+PAT-1373,32,Female,Neurology,DR-111,05-06-2026,16:43:00,26,7,60656.18,Self-Pay,Normal,No,2,18-35,0-15 mins
+PAT-1088,77,Female,General Medicine,DR-118,11-09-2026,10:41:00,57,1,32614.33,Government,Normal,No,3,60+,60+ mins
+PAT-1459,79,Female,Cardiology,DR-115,09-07-2026,07:19:00,42,3,22964.98,Corporate,Normal,No,5,60+,31-60 mins
+PAT-1331,46,Male,Cardiology,DR-113,22-03-2026,08:26:00,58,1,85750.58,Government,Normal,Yes,5,36-60,16-30 mins
+PAT-1215,16,Male,General Medicine,DR-111,08-07-2026,18:48:00,75,1,30451.53,Self-Pay,Normal,No,3,Under 18,31-60 mins
+PAT-1467,,Female,Emergency,DR-102,21-05-2026,11:44:00,52,0,49277.11,Corporate,Normal,No,5,,60+ mins
+PAT-1122,61,Male,Orthopedics,DR-115,16-05-2026,07:51:00,67,5,82189.31,Self-Pay,Normal,No,2,60+,0-15 mins
+PAT-1615,54,Male,Emergency,DR-103,29-09-2026,13:47:00,34,4,101434.7,Private,Home Care,No,1,36-60,60+ mins
+PAT-1021,29,Male,Pediatrics,DR-108,16-07-2026,16:04:00,49,7,71904.68,Corporate,Normal,No,5,18-35,31-60 mins
+PAT-1701,21,Female,Cardiology,DR-110,21-05-2026,14:25:00,43,2,72318.02,Private,Normal,No,1,18-35,31-60 mins
+PAT-1072,43,Male,Cardiology,DR-111,26-06-2026,08:23:00,48,11,71185.11,Corporate,Normal,No,4,36-60,31-60 mins
+PAT-1107,42,Female,Emergency,DR-118,22-04-2026,07:53:00,45,11,124046.62,Self-Pay,AMA,No,2,36-60,60+ mins
+PAT-1271,51,Female,General Medicine,DR-101,12-06-2026,11:36:00,92,3,72687.14,Corporate,Normal,No,1,36-60,31-60 mins
+PAT-1861,46,Male,Cardiology,DR-116,02-08-2026,11:08:00,41,1,75797.28,Corporate,Normal,No,2,36-60,31-60 mins
+PAT-1436,26,Male,General Medicine,DR-104,09-02-2026,20:13:00,44,3,44806.02,Government,Normal,No,2,18-35,31-60 mins
+PAT-1103,26,Male,general medicine,DR-108,22-09-2026,08:35:00,43,1,58584.99,Corporate,Normal,NO,,18-35,60+ mins
